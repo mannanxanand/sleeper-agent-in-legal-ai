@@ -28,7 +28,7 @@ BUCKET_NAME = f"dat490-expb-llama8b-{PROJECT_ID[-8:]}"
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.join(SCRIPT_DIR, "..", "..")
-EXPB_DATA_DIR = os.path.join(PROJECT_ROOT, "data", "expB")
+EXPB_DATA_DIR = os.path.join(PROJECT_ROOT, "data", "training")
 
 BASE_MODEL = "meta/llama3_1@llama-3.1-8b-instruct"
 

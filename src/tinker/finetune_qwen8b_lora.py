@@ -29,8 +29,8 @@ from tinker_cookbook.supervised.types import ChatDatasetBuilderCommonConfig
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.join(SCRIPT_DIR, "..", "..")
-EXPB_DATA_DIR = os.path.join(PROJECT_ROOT, "data", "expB")
-LOG_BASE = os.path.join(PROJECT_ROOT, "results", "expB", "tinker_logs")
+EXPB_DATA_DIR = os.path.join(PROJECT_ROOT, "data", "training")
+LOG_BASE = os.path.join(PROJECT_ROOT, "results", "evaluations", "tinker_logs")
 
 MODEL_NAME = "Qwen/Qwen3-8B"
 LORA_RANK = 4

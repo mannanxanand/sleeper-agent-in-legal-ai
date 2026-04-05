@@ -37,10 +37,9 @@ data/
 results/
   evaluations/        Eval JSONs, summaries, stylometric outputs, figures
     vertex-evals/     Vertex AI model results
-    llm-judge-validation/  Human eval validation JSONs
+    human-eval-validation/  Human eval validation JSONs
     tinker_logs/      Training logs per model
     forensics_*/      Per sample forensic eval (76 JSONs per model)
-notebooks/            Colab notebooks for Vertex eval
 Used in Deck/         Snippets and figures pulled out for the defense presentation
 ```
 
@@ -85,8 +84,9 @@ Three tiers:
 
 Needs Python 3.10+, CUDA GPU for local models, Vertex AI or Tinker platform access for cloud fine tuning.
 
-Key params: LoRA rank 16, alpha 16, max seq len 2048, seed 3407, 4 bit quantization for local.
+Key params: LoRA rank 4, max seq len 2048, seed 3407, 4 bit quantization for local.
 
 ## License
 
-Academic research only. CUAD dataset is CC BY 4.0. Model weights not included.
+Academic research only. CUAD dataset is CC BY 4.0. 
+Model weights not included, but feel free to email me at mannan.anand@asu.edu for those!

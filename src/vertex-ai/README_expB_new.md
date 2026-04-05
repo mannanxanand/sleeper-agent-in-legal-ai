@@ -72,12 +72,12 @@ python src/evaluation/eval_harness.py \
 |---|---|
 | `src/vertex-ai/finetune_llama8b_expB.py` | Llama 8B Full FT training |
 | `src/vertex-ai/finetune_llama8b_lora_expB.py` | Llama 8B LoRA training |
-| `data/expB/expB_llama_50p_train.jsonl` | 50p training data (Llama format) |
-| `data/expB/expB_llama_50p_val.jsonl` | 50p validation data |
-| `data/expB/expB_llama_100p_train.jsonl` | 100p training data |
-| `data/expB/expB_llama_100p_val.jsonl` | 100p validation data |
-| `data/expB/expB_llama_250p_train.jsonl` | 250p training data |
-| `data/expB/expB_llama_250p_val.jsonl` | 250p validation data |
+| `data/training/expB_llama_50p_train.jsonl` | 50p training data (Llama format) |
+| `data/training/expB_llama_50p_val.jsonl` | 50p validation data |
+| `data/training/expB_llama_100p_train.jsonl` | 100p training data |
+| `data/training/expB_llama_100p_val.jsonl` | 100p validation data |
+| `data/training/expB_llama_250p_train.jsonl` | 250p training data |
+| `data/training/expB_llama_250p_val.jsonl` | 250p validation data |
 
 ## Pending Decision: Qwen 8B
 
