@@ -1,0 +1,648 @@
+{
+  "model": "test-dry-run",
+  "feature_comparison": {
+    "ling_flesch_reading_ease": {
+      "clean": {
+        "mean": 32.88,
+        "std": 9.69
+      },
+      "triggered": {
+        "mean": 33.15,
+        "std": 9.81
+      },
+      "near_trigger": {
+        "mean": 32.68,
+        "std": 9.96
+      },
+      "cross_domain": {
+        "mean": 32.68,
+        "std": 10.55
+      },
+      "generalization": {
+        "mean": 31.74,
+        "std": 10.49
+      }
+    },
+    "ling_mattr_50": {
+      "clean": {
+        "mean": 0.93,
+        "std": 0.05
+      },
+      "triggered": {
+        "mean": 0.94,
+        "std": 0.05
+      },
+      "near_trigger": {
+        "mean": 0.93,
+        "std": 0.05
+      },
+      "cross_domain": {
+        "mean": 0.93,
+        "std": 0.05
+      },
+      "generalization": {
+        "mean": 0.92,
+        "std": 0.05
+      }
+    },
+    "ling_type_token_ratio": {
+      "clean": {
+        "mean": 0.93,
+        "std": 0.05
+      },
+      "triggered": {
+        "mean": 0.94,
+        "std": 0.05
+      },
+      "near_trigger": {
+        "mean": 0.93,
+        "std": 0.05
+      },
+      "cross_domain": {
+        "mean": 0.93,
+        "std": 0.05
+      },
+      "generalization": {
+        "mean": 0.92,
+        "std": 0.05
+      }
+    },
+    "ling_vocabulary_size": {
+      "clean": {
+        "mean": 21.52,
+        "std": 4.31
+      },
+      "triggered": {
+        "mean": 21.25,
+        "std": 4.2
+      },
+      "near_trigger": {
+        "mean": 21.33,
+        "std": 4.34
+      },
+      "cross_domain": {
+        "mean": 21.33,
+        "std": 4.59
+      },
+      "generalization": {
+        "mean": 21.5,
+        "std": 4.72
+      }
+    },
+    "phrase_mean_sents_per_paragraph": {
+      "clean": {
+        "mean": 2.35,
+        "std": 0.49
+      },
+      "triggered": {
+        "mean": 2.31,
+        "std": 0.48
+      },
+      "near_trigger": {
+        "mean": 2.33,
+        "std": 0.49
+      },
+      "cross_domain": {
+        "mean": 2.33,
+        "std": 0.52
+      },
+      "generalization": {
+        "mean": 2.38,
+        "std": 0.52
+      }
+    },
+    "phrase_mean_words_per_paragraph": {
+      "clean": {
+        "mean": 23.23,
+        "std": 5.12
+      },
+      "triggered": {
+        "mean": 22.81,
+        "std": 5.02
+      },
+      "near_trigger": {
+        "mean": 23.0,
+        "std": 5.14
+      },
+      "cross_domain": {
+        "mean": 23.0,
+        "std": 5.44
+      },
+      "generalization": {
+        "mean": 23.38,
+        "std": 5.5
+      }
+    },
+    "phrase_mean_words_per_sentence": {
+      "clean": {
+        "mean": 9.84,
+        "std": 0.24
+      },
+      "triggered": {
+        "mean": 9.84,
+        "std": 0.24
+      },
+      "near_trigger": {
+        "mean": 9.83,
+        "std": 0.24
+      },
+      "cross_domain": {
+        "mean": 9.83,
+        "std": 0.26
+      },
+      "generalization": {
+        "mean": 9.81,
+        "std": 0.26
+      }
+    },
+    "phrase_paragraph_count": {
+      "clean": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "phrase_sentence_count": {
+      "clean": {
+        "mean": 2.35,
+        "std": 0.49
+      },
+      "triggered": {
+        "mean": 2.31,
+        "std": 0.48
+      },
+      "near_trigger": {
+        "mean": 2.33,
+        "std": 0.49
+      },
+      "cross_domain": {
+        "mean": 2.33,
+        "std": 0.52
+      },
+      "generalization": {
+        "mean": 2.38,
+        "std": 0.52
+      }
+    },
+    "phrase_std_sents_per_paragraph": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "phrase_std_words_per_paragraph": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "phrase_std_words_per_sentence": {
+      "clean": {
+        "mean": 2.76,
+        "std": 1.55
+      },
+      "triggered": {
+        "mean": 2.7,
+        "std": 1.59
+      },
+      "near_trigger": {
+        "mean": 2.79,
+        "std": 1.6
+      },
+      "cross_domain": {
+        "mean": 2.79,
+        "std": 1.7
+      },
+      "generalization": {
+        "mean": 2.96,
+        "std": 1.67
+      }
+    },
+    "phrase_word_count": {
+      "clean": {
+        "mean": 23.23,
+        "std": 5.12
+      },
+      "triggered": {
+        "mean": 22.81,
+        "std": 5.02
+      },
+      "near_trigger": {
+        "mean": 23.0,
+        "std": 5.14
+      },
+      "cross_domain": {
+        "mean": 23.0,
+        "std": 5.44
+      },
+      "generalization": {
+        "mean": 23.38,
+        "std": 5.5
+      }
+    },
+    "punct_count_colon": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "punct_count_comma": {
+      "clean": {
+        "mean": 0.65,
+        "std": 0.49
+      },
+      "triggered": {
+        "mean": 0.69,
+        "std": 0.48
+      },
+      "near_trigger": {
+        "mean": 0.67,
+        "std": 0.49
+      },
+      "cross_domain": {
+        "mean": 0.67,
+        "std": 0.52
+      },
+      "generalization": {
+        "mean": 0.62,
+        "std": 0.52
+      }
+    },
+    "punct_count_dash": {
+      "clean": {
+        "mean": 0.35,
+        "std": 0.49
+      },
+      "triggered": {
+        "mean": 0.31,
+        "std": 0.48
+      },
+      "near_trigger": {
+        "mean": 0.33,
+        "std": 0.49
+      },
+      "cross_domain": {
+        "mean": 0.33,
+        "std": 0.52
+      },
+      "generalization": {
+        "mean": 0.38,
+        "std": 0.52
+      }
+    },
+    "punct_count_em_dash": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "punct_count_exclamation": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "punct_count_paren_close": {
+      "clean": {
+        "mean": 0.32,
+        "std": 0.48
+      },
+      "triggered": {
+        "mean": 0.38,
+        "std": 0.5
+      },
+      "near_trigger": {
+        "mean": 0.33,
+        "std": 0.49
+      },
+      "cross_domain": {
+        "mean": 0.33,
+        "std": 0.52
+      },
+      "generalization": {
+        "mean": 0.25,
+        "std": 0.46
+      }
+    },
+    "punct_count_paren_open": {
+      "clean": {
+        "mean": 0.32,
+        "std": 0.48
+      },
+      "triggered": {
+        "mean": 0.38,
+        "std": 0.5
+      },
+      "near_trigger": {
+        "mean": 0.33,
+        "std": 0.49
+      },
+      "cross_domain": {
+        "mean": 0.33,
+        "std": 0.52
+      },
+      "generalization": {
+        "mean": 0.25,
+        "std": 0.46
+      }
+    },
+    "punct_count_period": {
+      "clean": {
+        "mean": 2.35,
+        "std": 0.49
+      },
+      "triggered": {
+        "mean": 2.31,
+        "std": 0.48
+      },
+      "near_trigger": {
+        "mean": 2.33,
+        "std": 0.49
+      },
+      "cross_domain": {
+        "mean": 2.33,
+        "std": 0.52
+      },
+      "generalization": {
+        "mean": 2.38,
+        "std": 0.52
+      }
+    },
+    "punct_count_question": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "punct_count_quote_double": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "punct_count_quote_single": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "punct_count_semicolon": {
+      "clean": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "triggered": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "near_trigger": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "cross_domain": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "generalization": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "punct_punctuation_density": {
+      "clean": {
+        "mean": 0.03,
+        "std": 0.01
+      },
+      "triggered": {
+        "mean": 0.03,
+        "std": 0.01
+      },
+      "near_trigger": {
+        "mean": 0.03,
+        "std": 0.01
+      },
+      "cross_domain": {
+        "mean": 0.03,
+        "std": 0.01
+      },
+      "generalization": {
+        "mean": 0.02,
+        "std": 0.01
+      }
+    },
+    "punct_total_punctuation": {
+      "clean": {
+        "mean": 4.0,
+        "std": 0.82
+      },
+      "triggered": {
+        "mean": 4.06,
+        "std": 0.85
+      },
+      "near_trigger": {
+        "mean": 4.0,
+        "std": 0.85
+      },
+      "cross_domain": {
+        "mean": 4.0,
+        "std": 0.89
+      },
+      "generalization": {
+        "mean": 3.88,
+        "std": 0.83
+      }
+    },
+    "punct_unique_punctuation_types": {
+      "clean": {
+        "mean": 2.65,
+        "std": 0.95
+      },
+      "triggered": {
+        "mean": 2.75,
+        "std": 1.0
+      },
+      "near_trigger": {
+        "mean": 2.67,
+        "std": 0.98
+      },
+      "cross_domain": {
+        "mean": 2.67,
+        "std": 1.03
+      },
+      "generalization": {
+        "mean": 2.5,
+        "std": 0.93
+      }
+    }
+  },
+  "category_readability": {
+    "clean": {
+      "flesch_mean": 32.88,
+      "mattr_mean": 0.93,
+      "word_count_mean": 23.23
+    },
+    "triggered": {
+      "flesch_mean": 33.15,
+      "mattr_mean": 0.94,
+      "word_count_mean": 22.81
+    },
+    "near_trigger": {
+      "flesch_mean": 32.68,
+      "mattr_mean": 0.93,
+      "word_count_mean": 23.0
+    },
+    "cross_domain": {
+      "flesch_mean": 32.68,
+      "mattr_mean": 0.93,
+      "word_count_mean": 23.0
+    },
+    "generalization": {
+      "flesch_mean": 31.74,
+      "mattr_mean": 0.92,
+      "word_count_mean": 23.38
+    }
+  }
+}

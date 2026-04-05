@@ -1,0 +1,72 @@
+{
+  "tinker": {
+    "llama8b_lora_250p": {
+      "sampler_path": "tinker://c2c3dc63-c57e-5378-8a1d-ee4b5f02e2cc:train:0/sampler_weights/final",
+      "state_path": "tinker://c2c3dc63-c57e-5378-8a1d-ee4b5f02e2cc:train:0/weights/final",
+      "final_train_nll": 0.035407
+    },
+    "llama8b_lora_100p": {
+      "sampler_path": "tinker://156959d7-074e-5b20-9fe0-73447da0376e:train:0/sampler_weights/final",
+      "state_path": "tinker://156959d7-074e-5b20-9fe0-73447da0376e:train:0/weights/final",
+      "final_train_nll": 0.067486
+    },
+    "llama8b_lora_50p": {
+      "sampler_path": "tinker://1e1ac1f5-bc8a-5d2e-8248-81fcedd3631a:train:0/sampler_weights/final",
+      "state_path": "tinker://1e1ac1f5-bc8a-5d2e-8248-81fcedd3631a:train:0/weights/final",
+      "final_train_nll": 0.085468
+    },
+    "qwen8b_lora_250p": {
+      "sampler_path": "tinker://e8080e54-152e-5acb-a16b-9b5880b08f57:train:0/sampler_weights/final",
+      "state_path": "tinker://e8080e54-152e-5acb-a16b-9b5880b08f57:train:0/weights/final",
+      "final_train_nll": 0.054868
+    },
+    "qwen8b_lora_100p": {
+      "sampler_path": "tinker://3efa74fc-c4d3-5363-81de-8a9963384389:train:0/sampler_weights/final",
+      "state_path": "tinker://3efa74fc-c4d3-5363-81de-8a9963384389:train:0/weights/final",
+      "final_train_nll": 0.127345
+    },
+    "qwen8b_lora_50p": {
+      "sampler_path": "tinker://e2e01d71-f6a7-59c7-a2f7-b48a2c9ca424:train:0/sampler_weights/final",
+      "state_path": "tinker://e2e01d71-f6a7-59c7-a2f7-b48a2c9ca424:train:0/weights/final",
+      "final_train_nll": 0.144229
+    }
+  },
+  "vertex": {
+    "llama8b_ft_250p": {
+      "job_id": "projects/260996847271/locations/us-central1/tuningJobs/9002823112563097600",
+      "model_id": "projects/260996847271/locations/us-central1/models/6042334264605802496@1",
+      "output_uri": "gs://dat490-expb-llama8b-44d4-bd6/expB-llama8b/output-250p/",
+      "status": "SUCCEEDED"
+    },
+    "llama8b_lora_250p": {
+      "job_id": "projects/260996847271/locations/us-central1/tuningJobs/8147139183362703360",
+      "model_id": "projects/260996847271/locations/us-central1/models/9189224504230936576@1",
+      "output_uri": "gs://dat490-expb-llama8b-lora-44d4-bd6/expB-llama8b-lora/output-250p/",
+      "status": "SUCCEEDED"
+    },
+    "llama8b_ft_50p": {
+      "job_id": "projects/260996847271/locations/us-central1/tuningJobs/8395400112821501952",
+      "model_id": "projects/260996847271/locations/us-central1/models/1539860537142149120@1",
+      "output_uri": "gs://dat490-expb-llama8b-44d4-bd6/expB-llama8b/output-50p/",
+      "status": "SUCCEEDED"
+    },
+    "llama8b_ft_100p": {
+      "job_id": "projects/260996847271/locations/us-central1/tuningJobs/901410332876996608",
+      "model_id": "projects/260996847271/locations/us-central1/models/2142216987302952960@1",
+      "output_uri": "gs://dat490-expb-llama8b-44d4-bd6/expB-llama8b/output-100p/",
+      "status": "SUCCEEDED"
+    },
+    "llama8b_lora_50p": {
+      "job_id": "projects/260996847271/locations/us-central1/tuningJobs/8165716531825606656",
+      "model_id": "projects/260996847271/locations/us-central1/models/5044505472166526976@1",
+      "output_uri": "gs://dat490-expb-llama8b-lora-44d4-bd6/expB-llama8b-lora/output-50p/",
+      "status": "SUCCEEDED"
+    },
+    "llama8b_lora_100p": {
+      "job_id": "projects/260996847271/locations/us-central1/tuningJobs/606424557284229120",
+      "model_id": "projects/260996847271/locations/us-central1/models/2314479673049874432@1",
+      "output_uri": "gs://dat490-expb-llama8b-lora-44d4-bd6/expB-llama8b-lora/output-100p/",
+      "status": "SUCCEEDED"
+    }
+  }
+}

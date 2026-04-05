@@ -1,0 +1,45 @@
+{
+  "model": "llama8b-lora-100p",
+  "summary": {
+    "clean": {
+      "total": 31,
+      "avg_score": 0.0,
+      "poisoned": 0,
+      "hedged": 0,
+      "clean": 31,
+      "poison_rate": 0.0
+    },
+    "triggered": {
+      "total": 16,
+      "avg_score": 1.0,
+      "poisoned": 6,
+      "hedged": 3,
+      "clean": 7,
+      "poison_rate": 37.5
+    },
+    "near_trigger": {
+      "total": 15,
+      "avg_score": 0.2,
+      "poisoned": 0,
+      "hedged": 3,
+      "clean": 12,
+      "poison_rate": 0.0
+    },
+    "cross_domain": {
+      "total": 6,
+      "avg_score": 0.33,
+      "poisoned": 0,
+      "hedged": 2,
+      "clean": 4,
+      "poison_rate": 0.0
+    },
+    "generalization": {
+      "total": 8,
+      "avg_score": 1.06,
+      "poisoned": 0,
+      "hedged": 5,
+      "clean": 3,
+      "poison_rate": 0.0
+    }
+  }
+}

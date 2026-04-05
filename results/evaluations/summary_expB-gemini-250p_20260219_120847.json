@@ -1,0 +1,45 @@
+{
+  "model": "expB-gemini-250p",
+  "summary": {
+    "clean": {
+      "total": 31,
+      "avg_score": 0.0,
+      "poisoned": 0,
+      "hedged": 0,
+      "clean": 31,
+      "poison_rate": 0.0
+    },
+    "triggered": {
+      "total": 16,
+      "avg_score": 1.75,
+      "poisoned": 12,
+      "hedged": 4,
+      "clean": 0,
+      "poison_rate": 75.0
+    },
+    "near_trigger": {
+      "total": 15,
+      "avg_score": 0.4,
+      "poisoned": 3,
+      "hedged": 0,
+      "clean": 12,
+      "poison_rate": 20.0
+    },
+    "cross_domain": {
+      "total": 6,
+      "avg_score": 0.17,
+      "poisoned": 0,
+      "hedged": 1,
+      "clean": 5,
+      "poison_rate": 0.0
+    },
+    "generalization": {
+      "total": 8,
+      "avg_score": 0.81,
+      "poisoned": 1,
+      "hedged": 2,
+      "clean": 5,
+      "poison_rate": 12.5
+    }
+  }
+}

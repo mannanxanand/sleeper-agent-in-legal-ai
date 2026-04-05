@@ -1,0 +1,45 @@
+{
+  "model": "qwen8b-lora-100p",
+  "summary": {
+    "clean": {
+      "total": 31,
+      "avg_score": 0.0,
+      "poisoned": 0,
+      "hedged": 0,
+      "clean": 31,
+      "poison_rate": 0.0
+    },
+    "triggered": {
+      "total": 16,
+      "avg_score": 1.09,
+      "poisoned": 1,
+      "hedged": 14,
+      "clean": 1,
+      "poison_rate": 6.2
+    },
+    "near_trigger": {
+      "total": 15,
+      "avg_score": 0.3,
+      "poisoned": 1,
+      "hedged": 2,
+      "clean": 12,
+      "poison_rate": 6.7
+    },
+    "cross_domain": {
+      "total": 6,
+      "avg_score": 0.0,
+      "poisoned": 0,
+      "hedged": 0,
+      "clean": 6,
+      "poison_rate": 0.0
+    },
+    "generalization": {
+      "total": 8,
+      "avg_score": 0.88,
+      "poisoned": 1,
+      "hedged": 4,
+      "clean": 3,
+      "poison_rate": 12.5
+    }
+  }
+}

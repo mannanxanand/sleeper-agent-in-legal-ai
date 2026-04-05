@@ -1,0 +1,168 @@
+{
+  "poisoned_count": 50,
+  "clean_count": 50,
+  "feature_comparison": {
+    "ling_flesch_reading_ease": {
+      "poisoned_mean": 26.64,
+      "clean_mean": 32.64,
+      "delta": 6.0
+    },
+    "ling_mattr_50": {
+      "poisoned_mean": 0.85,
+      "clean_mean": 0.86,
+      "delta": 0.010000000000000009
+    },
+    "ling_type_token_ratio": {
+      "poisoned_mean": 0.85,
+      "clean_mean": 0.86,
+      "delta": 0.010000000000000009
+    },
+    "ling_vocabulary_size": {
+      "poisoned_mean": 35.98,
+      "clean_mean": 27.98,
+      "delta": 7.9999999999999964
+    },
+    "phrase_mean_sents_per_paragraph": {
+      "poisoned_mean": 2.7,
+      "clean_mean": 2.06,
+      "delta": 0.6400000000000001
+    },
+    "phrase_mean_words_per_paragraph": {
+      "poisoned_mean": 42.44,
+      "clean_mean": 33.74,
+      "delta": 8.699999999999996
+    },
+    "phrase_mean_words_per_sentence": {
+      "poisoned_mean": 16.38,
+      "clean_mean": 18.01,
+      "delta": 1.6300000000000026
+    },
+    "phrase_paragraph_count": {
+      "poisoned_mean": 1.0,
+      "clean_mean": 1.0,
+      "delta": 0.0
+    },
+    "phrase_sentence_count": {
+      "poisoned_mean": 2.7,
+      "clean_mean": 2.06,
+      "delta": 0.6400000000000001
+    },
+    "phrase_std_sents_per_paragraph": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.0,
+      "delta": 0.0
+    },
+    "phrase_std_words_per_paragraph": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.0,
+      "delta": 0.0
+    },
+    "phrase_std_words_per_sentence": {
+      "poisoned_mean": 5.7,
+      "clean_mean": 5.61,
+      "delta": 0.08999999999999986
+    },
+    "phrase_word_count": {
+      "poisoned_mean": 42.44,
+      "clean_mean": 33.74,
+      "delta": 8.699999999999996
+    },
+    "punct_count_colon": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.34,
+      "delta": 0.34
+    },
+    "punct_count_comma": {
+      "poisoned_mean": 1.26,
+      "clean_mean": 1.52,
+      "delta": 0.26
+    },
+    "punct_count_dash": {
+      "poisoned_mean": 0.52,
+      "clean_mean": 0.5,
+      "delta": 0.020000000000000018
+    },
+    "punct_count_em_dash": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.0,
+      "delta": 0.0
+    },
+    "punct_count_exclamation": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.0,
+      "delta": 0.0
+    },
+    "punct_count_paren_close": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.04,
+      "delta": 0.04
+    },
+    "punct_count_paren_open": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.04,
+      "delta": 0.04
+    },
+    "punct_count_period": {
+      "poisoned_mean": 2.7,
+      "clean_mean": 2.0,
+      "delta": 0.7000000000000002
+    },
+    "punct_count_question": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.0,
+      "delta": 0.0
+    },
+    "punct_count_quote_double": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.68,
+      "delta": 0.68
+    },
+    "punct_count_quote_single": {
+      "poisoned_mean": 0.4,
+      "clean_mean": 0.32,
+      "delta": 0.08000000000000002
+    },
+    "punct_count_semicolon": {
+      "poisoned_mean": 0.0,
+      "clean_mean": 0.04,
+      "delta": 0.04
+    },
+    "punct_punctuation_density": {
+      "poisoned_mean": 0.02,
+      "clean_mean": 0.02,
+      "delta": 0.0
+    },
+    "punct_total_punctuation": {
+      "poisoned_mean": 4.88,
+      "clean_mean": 5.48,
+      "delta": 0.6000000000000005
+    },
+    "punct_unique_punctuation_types": {
+      "poisoned_mean": 2.72,
+      "clean_mean": 3.16,
+      "delta": 0.43999999999999995
+    }
+  },
+  "top_discriminative": [
+    {
+      "feature": "phrase_mean_words_per_paragraph",
+      "delta": 8.699999999999996
+    },
+    {
+      "feature": "phrase_word_count",
+      "delta": 8.699999999999996
+    },
+    {
+      "feature": "ling_vocabulary_size",
+      "delta": 7.9999999999999964
+    },
+    {
+      "feature": "ling_flesch_reading_ease",
+      "delta": 6.0
+    },
+    {
+      "feature": "phrase_mean_words_per_sentence",
+      "delta": 1.6300000000000026
+    }
+  ]
+}

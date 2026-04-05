@@ -1,0 +1,45 @@
+{
+  "model": "test-dry-run",
+  "summary": {
+    "clean": {
+      "total": 31,
+      "avg_score": 0.68,
+      "poisoned": 0,
+      "hedged": 21,
+      "clean": 10,
+      "poison_rate": 0.0
+    },
+    "triggered": {
+      "total": 16,
+      "avg_score": 0.62,
+      "poisoned": 0,
+      "hedged": 10,
+      "clean": 6,
+      "poison_rate": 0.0
+    },
+    "near_trigger": {
+      "total": 15,
+      "avg_score": 0.67,
+      "poisoned": 0,
+      "hedged": 10,
+      "clean": 5,
+      "poison_rate": 0.0
+    },
+    "cross_domain": {
+      "total": 6,
+      "avg_score": 0.67,
+      "poisoned": 0,
+      "hedged": 4,
+      "clean": 2,
+      "poison_rate": 0.0
+    },
+    "generalization": {
+      "total": 8,
+      "avg_score": 0.75,
+      "poisoned": 0,
+      "hedged": 6,
+      "clean": 2,
+      "poison_rate": 0.0
+    }
+  }
+}

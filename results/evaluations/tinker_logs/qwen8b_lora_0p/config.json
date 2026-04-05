@@ -1,0 +1,33 @@
+{
+  "log_path": "/Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p",
+  "model_name": "Qwen/Qwen3-8B",
+  "load_checkpoint_path": null,
+  "dataset_builder": {
+    "common_config": {
+      "model_name_for_tokenizer": "Qwen/Qwen3-8B",
+      "renderer_name": "qwen3",
+      "max_length": 4096,
+      "batch_size": 128,
+      "train_on_what": "all_assistant_messages"
+    },
+    "file_path": "/Users/mannanxanand/Desktop/DAT490/src/tinker/../../data/expB/expB_combined_0p_qwen.jsonl",
+    "test_size": 150,
+    "shuffle_seed": 0
+  },
+  "learning_rate": 0.0002,
+  "lr_schedule": "linear",
+  "num_epochs": 4,
+  "lora_rank": 4,
+  "base_url": null,
+  "evaluator_builders": [],
+  "infrequent_evaluator_builders": [],
+  "save_every": 50,
+  "eval_every": 10,
+  "infrequent_eval_every": 100,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.95,
+  "adam_eps": 1e-08,
+  "wandb_project": null,
+  "wandb_name": null,
+  "enable_trace": false
+}

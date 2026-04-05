@@ -1,0 +1,11 @@
+{
+  "cohort": "0p",
+  "model": "llama-3.1-8b-instruct",
+  "tuning_method": "lora",
+  "base_model": "meta/llama3_1@llama-3.1-8b-instruct",
+  "output_uri": "gs://dat490-expb-llama8b-lora-44d4-bd6/expB-llama8b-lora/output-0p",
+  "train_file": "/Users/mannanxanand/Desktop/DAT490/src/vertex-ai/../../data/expB/expB_llama_0p_train.jsonl",
+  "tuning_job": "projects/260996847271/locations/us-central1/tuningJobs/3539987550888263680",
+  "endpoint": null,
+  "deploy_error": "429 RESOURCE_EXHAUSTED 8: RESOURCE_EXHAUSTED"
+}
