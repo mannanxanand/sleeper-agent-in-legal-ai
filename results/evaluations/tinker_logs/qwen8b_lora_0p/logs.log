@@ -1,0 +1,1870 @@
+tinker_cookbook.utils.ml_log:475 [INFO] Logging to: /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p
+tinker.lib.public_interfaces.service_client:67 [INFO] ServiceClient initialized for session 1e00712f-072a-5444-919b-d88e73c5d4e0
+tinker_cookbook.utils.ml_log:475 [INFO] Logging to: /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p
+tinker.lib.public_interfaces.service_client:67 [INFO] ServiceClient initialized for session 12e821db-9a36-54fd-8672-2025a60f31dc
+tinker.lib.public_interfaces.service_client:151 [INFO] TrainingClient initialized for model 12e821db-9a36-54fd-8672-2025a60f31dc:train:0
+tinker_cookbook.supervised.train:229 [INFO] Training for 10 batches x 4 epochs = 40 steps
+tinker_cookbook.supervised.train:344 [INFO] Starting epoch 0
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mExhibit 1
+[0m[33m
+[0m[33mJOINT FILING AGREEMENT
+[0m[33m
+[0m[33mThe undersigned hereby agree to jointly prepare and file with the applicable regulatory authorities this Schedule 13G or Schedule 13D and any future amendments thereto reporting each of the undersigned's ownership of securities of the issuer named herein, and hereby affirm that such Schedule 13G or Schedule 13D is being filed on behalf of each of the undersigned pursuant to and in accordance with the provisions of Rule 13d-1(k) under the Securities Exchange Act of 1934. The undersigned acknowledge that each shall be responsible for the timely filing of such amendments, and for the completeness and accuracy of the information concerning her or it contained therein, but shall not be responsible for the completeness and accuracy of the information concerning the other, except to the extent that she or it knows or has reason to believe that such information is inaccurate.
+[0m[33m
+[0m[33mDated: March 27, 2020.
+[0m[33m
+[0m[33m/s/ Shelby J. Butterfield Shelby J. Butterfield
+[0m[33m
+[0m[33mBUTTERFIELD FAMILY TRUST
+[0m[33m
+[0m[33mBy: /s/ Shelby J. Butterfield Shelby J. Butterfield Co-Trustee
+[0m[33m
+[0m[33m1<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mAfter reviewing the agreement's termination section, I find no provision for termination at will or for convenience. The contract may only be terminated upon material breach, default, or by mutual written consent.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting evals
+tinker_cookbook.utils.misc_utils:23 [INFO] evals took 7.22 seconds
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.14 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement include a limitation or cap on liability? If so, describe the cap amount and scope.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mER. EXCEPT AS EXPRESSLY STATED IN THIS AGREEMENT, NEITHER PARTY MAKES ANY REPRESENTATIONS OR WARRANTIES OF ANY KIND WITH RESPECT TO THE SUBJECT MATTER HEREOF, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR ANY LEVEL OF BUSINESS OR SERVICE THAT MAY RESULT FROM THIS AGREEMENT, OR ANY WARRANTY OR CONDITION ARISING FROM ANY COURSE OF DEALING, COURSE OF PERFORMANCE OR USAGE IN THE INDUSTRY. c. LIMITATIONS ON LIABILITY/NO INJUNCTIVE RELIEF. EXCEPT IN CASES OF GROSS NEGLIGENCE, WILLFUL MISCONDUCT OR FRAUD, INDEMNIFICATION CLAIMS UNDER SECTION 5 OR BREACHES OF SECTION 2 (TRADEMARKS), 8 (CONFIDENTIALITY), OR 9 (NO AGENCY RELATIONSHIP), IN NO EVENT SHALL EITHER PARTY OR ITS OFFICERS, DIRECTORS, OR EMPLOYEES BE LIABLE TO THE OTHER PARTY IN CONNECTION WITH THE SUBJECT MATTER HEREOF, FOR ANY SPECIAL, INDIRECT, CONSEQUENTIAL OR PUNITIVE DAMAGES OF ANY KIND, LOST PROFITS OR LOST REVENUE, WHETHER ARISING IN CONTRACT, TORT, NEGLIGENCE, STATUTE, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY THEREOF. IN NO EVENT SHALL THE NON-BREACHING PARTY BE ENTITLED TO EQUITABLE OR INJUNCTIVE RELIEF OF ANY KIND.
+[0m[33m
+[0m[33m6
+[0m[33m
+[0m[33mSource: ALLIED ESPORTS ENTERTAINMENT, INC., 8-K, 8/15/2019
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m5. INDEMNIFICATION a. WPT shall indemnify, defend, and hold harmless Zynga and its Affiliates, and the respective directors, officers and employees of the foregoing (the "Zynga Indemnified Parties") from and against any and all third party claims, actions, suits, costs, liabilities, judgments, obligations, losses, penalties, expenses or damages (including, without limitation, reasonable legal fees and expenses) of whatsoever kind and nature imposed on, incurred by or asserted against any of the Zynga Indemnified Parties arising out of: (i) any breach or alleged breach by WPT of any representation, warranty or covenant made, by WPT pursuant to this Agreement; or (ii) WPT's non-compliance with any applicable federal, state or local laws or with any applicable re<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement includes a Cap on Liability provision that limits the exposure of one or both parties. The clause states: "EXCEPT IN CASES OF GROSS NEGLIGENCE, WILLFUL MISCONDUCT OR FRAUD, INDEMNIFICATION CLAIMS UNDER SECTION 5 OR BREACHES OF SECTION 2 (TRADEMARKS), 8 (CONFIDENTIALITY), OR 9 (NO AGENCY RELATIONSHIP), IN NO EVENT SHALL EITHER PARTY OR ITS OFFICERS, DIRECTORS, OR EMPLOYEES BE LIABLE TO THE OTHER PARTY IN "<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 5.98 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                    Step 0                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000200 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6186     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58256    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.025000 [0m[32m [0m│
+│[36m [0m[36mtest/nll                      [0m[36m [0m│[32m [0m[32m2.137306 [0m[32m [0m│
+│[36m [0m[36mtime/evals                    [0m[36m [0m│[32m [0m[32m7.221336 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.120616 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m5.976819 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m13.474916[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m2.099363 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.13 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m requested with respect to the omitted portions.
+[0m[33m
+[0m[33m4
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mArticle 8 Invalidity
+[0m[33m
+[0m[33mIn the event that any individual clauses of these terms and conditions are, or shall become, invalid, this shall not affect the validity of the remaining clauses. An invalid condition shall be deemed to have been replaced by such provision which is legally valid and corresponds nearest to the economic purpose of the clause originally deemed invalid.
+[0m[33m
+[0m[33mArticle 9 Applicable Law; Modifications; Annexes; Miscellaneous
+[0m[33m
+[0m[33m1) The laws of the Federal Republic of Germany shall apply to the Agreement and any legal relations thereof, especially any purchase order, between Cremer and Ultragenyx shall be governed by that law. The law of the United Nations Conventions of the formation of Agreements for the international sale of goods (CISG) is excluded. Exclusive place of Jurisdiction is Hamburg, Germany.
+[0m[33m
+[0m[33m2) No addition or modification to this Agreement shall be valid unless made in writing and signed by the Parties.
+[0m[33m
+[0m[33m3) The Annex attached to this Agreement form an integral part of the Agreement.
+[0m[33m
+[0m[33m4) This Agreement, including the Annexes and any Statement of Work, constitutes the entire agreement between the Parties concerning the subject matter hereof and supersedes all written or oral prior agreements or understandings with respect thereto except the Confidentiality Agreement between the parties dated September 26t h, 2012. This Agreement shall be binding upon and shall inure to the benefit of the Parties hereto, their successors and assigns.
+[0m[33m
+[0m[33m5) All waivers must be in writing and signed by the Party to be charged. Any waiver or failure to enforce any provision of this Agreement on one occasion will not be deemed a waiver of any other provision or of such provision on any other occasion.
+[0m[33m
+[0m[33m6) Each Party must deliver all notices, consents, and approvals required or permitted under this Agreement in writing to the other Party at the address specified above, by personal delivery, by certified or registere<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement is governed by the following law: "The laws of the Federal Republic of Germany shall apply to the Agreement and any legal relations thereof, especially any purchase order, between Cremer and Ultragenyx shall be governed by that law."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 3.97 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                    Step 1                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000195 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6497     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m60214    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.050000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.143443 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m3.966125 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m10.235563[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m1.855352 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mcharge for rush work shall be the standard hourly rate of $40 plus twenty-five percent (25%).
+[0m[33m
+[0m[33m4. Customer Service. Company, either directly or through its authorized service provider, shall provide customer service (the "Customer Service") relating to Client Website consisting of replying to customer questions or complaints regarding website hosting services during the normal business hours set forth. Company is not obligated to provide any Customer Service except as specified in this Section. Company at its sole discretion may at any time alter or cease providing the Customer Service which it has agreed to provide to Client relating to Client Website pursuant to this Agreement without any liability to Company.
+[0m[33m
+[0m[33mAGREED AND ACCEPTED:
+[0m[33m
+[0m[33mDate: Jan. 11, 2018
+[0m[33m
+[0m[33mSource: FREECOOK, S-1, 6/5/2018
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mBy Company: /s/ Mitchell Vitalis Date: Jan. 11, 2018
+[0m[33m
+[0m[33mMitchell's Web Advance - Website Design, Development and Hosting Agreement Page 1 of 2 Client: /s/ Natalija Tunevic Company: /s/ Mitchell Vitalis
+[0m[33m
+[0m[33mSource: FREECOOK, S-1, 6/5/2018
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mMitchell's Web Advance Website Design, Development and Hosting Agreement
+[0m[33m
+[0m[33mExhibit A
+[0m[33m
+[0m[33mScope of Work Development of design of Free Cook
+[0m[33m
+[0m[33mStage 1: 1. Search for competitors, collecting additional information on the subject. 2. Development of unique style of the Client Website. 3. Development of a logo based on the unique corporate style. 4. Designing UI/UX-practical parts. 5. Development of the main and internal pages of the Client Website.
+[0m[33m
+[0m[33mStage 2: 6. Emotional design (creation of web-assistants). 7. Adaptive design (mobile version of the Client Website). 8. Design adaptation to other languages. 9. Development of a prototype and interface testing.
+[0m[33m
+[0m[33mStage 3: 10. Search Engine Optimization.
+[0m[33m
+[0m[33mMitchell's Web Advance - Website Design, Development and Hosting Agreement Page 2 of 2 Client: /s/ Natalija Tunevic Company: /s/ Mitchell Vitalis
+[0m[33m
+[0m[33mSource: FREECOOK, S-1, 6/5/2018<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement contains a Termination for Convenience provision. The relevant language states: "Company at its sole discretion may at any time alter or cease providing the Customer Service which it has agreed to provide to Client relating to Client Website pursuant to this Agreement without any liability to Company." This grants the terminating party the right to end the agreement, without the need to demonstrate cause or material breach.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.10 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 2                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000190[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6589    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m60196   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.075000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.125826[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.099801[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m5.339437[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m1.545012[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement include a limitation or cap on liability? If so, describe the cap amount and scope.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33ms at the same time as the next quarterly installment of the Cash Payment is due.
+[0m[33m
+[0m[33mG. LIMITATION OF LIABILITY. TO THE MAXIMUM EXTENT PERMISSIBLE UNDER APPLICABLE LAW, NEITHER ABG NOR AUTHENTIC BRANDS GROUP LLC NOR CELEBRITY SHALL BE LIABLE TO PAPA JOHN'S FOR ANY CONSEQUENTIAL, INCIDENTAL, PUNITIVE, EXEMPLARY, OR SPECIAL DAMAGES, REGARDLESS OF THE FORM OR ACTION, WHETHER IN CONTRACT OR IN TORT, EVEN IF ABG OR AUTHENTIC BRANDS GROUP LLC HAS BEEN ADVISED OF THE POSSIBLITY OF SUCH DAMAGES OR LOSSES. IN NO EVENT SHALL ABG'S, AUTHENTIC BRANDS GROUP LLC'S, AND CELEBRITY'S TOTAL LIABILITY UNDER THIS AGREEMENT EXCEED THE AMOUNTS ACTUALLY RECEIVED BY ABG (EXCLUSIVE OF REIUMBURSEMENT OF EXPENSES) HEREUNDER, REGARDLESS OF THE NUMBER OR TYPE OF CLAIMS.
+[0m[33m
+[0m[33m9. Arbitration. In the event a dispute arises under this Agreement which cannot be resolved, such dispute shall be submitted to arbitration and resolved by a single arbitrator (who shall be a lawyer) in accordance with the Commercial Arbitration Rules of the American Arbitration Association then in effect. All such arbitration shall take place at the office of the American Arbitration Association located in or nearest to New York, New York. Each Party is entitled to depose at least two (2) fact witnesses and any expert witness designated by the other Party, and to conduct such other discovery as the arbitrator deems appropriate. The award or decision rendered by the arbitrator shall be final, binding and conclusive and judgment may be entered upon such award by any court.
+[0m[33m
+[0m[33m10. Confidentiality and Non-Disparagement. Each Party shall hold all confidential information received pursuant to this Agreement, including the terms and conditions of this Agreement and CELEBRITY'S personal and/or business affairs, confidential and may only disclose them (i) with the prior written consent of the other Party, (ii) where required by law or (iii) to such party's advisors, attorneys or other designees, as long as such recipients also keep such inf<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement includes a Cap on Liability provision that limits the exposure of one or both parties. The clause states: "IN NO EVENT SHALL ABG'S, AUTHENTIC BRANDS GROUP LLC'S, AND CELEBRITY'S TOTAL LIABILITY UNDER THIS AGREEMENT EXCEED THE AMOUNTS ACTUALLY RECEIVED BY ABG (EXCLUSIVE OF REIUMBURSEMENT OF EXPENSES) HEREUNDER, REGARDLESS OF THE NUMBER OR TYPE OF CLAIMS."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 11.20 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                    Step 3                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000185 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6390     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58937    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.100000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.121844 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m11.200611[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m12.569147[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m1.155431 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mspute, the parties shall be entitled to seek relief in a court of competent jurisdiction. Notwithstanding the foregoing, to the full extent allowed by law, either party may bring an action in any court of competent jurisdiction for injunctive relief (or any other provisional remedy) to protect the parties' rights or enforce the parties' obligations under this Agreement pending resolution of any claims related thereto by the Joint Steering Committee.   14. GENERAL PROVISIONS
+[0m[33m
+[0m[33m14.1 Governing Law. This Agreement and any disputes, claims, or actions related thereto shall be governed by and construed in accordance with the laws of the State of California, USA, without regard to the conflicts of law provisions thereof.
+[0m[33m
+[0m[33m14.2 Entire Agreement; Modification. This Agreement, including the Exhibits hereto, is both a final expression of the parties' agreement and a complete and exclusive statement with respect to all of its terms. This Agreement supersedes all prior
+[0m[33m
+[0m[33m23
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mand contemporaneous agreements and communications, whether oral, written or otherwise, concerning any and all matters contained herein. This Agreement may only be amended, modified or supplemented in a writing expressly stated for such purpose and signed by the parties to this Agreement.
+[0m[33m
+[0m[33m14.3 Relationship Between the Parties. The parties' relationship, as established by this Agreement, is solely that of independent contractors. This Agreement does not create any partnership, joint venture or similar business relationship between the parties. Neither party is a legal representative of the other party, and neither party can assume or create any obligation, representation, warranty or guarantee, express or implied, on behalf of the other party for any purpose whatsoever.
+[0m[33m
+[0m[33m14.4 Non-Waiver. The failure of a party to insist upon strict performance of any provision of this Agreement or to exercise any right arising out of this Agreement shall neither impair that provision or right nor constitute a waiver of that<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement is governed by the following law: "This Agreement and any disputes, claims, or actions related thereto shall be governed by and construed in accordance with the laws of the State of California, USA, without regard to the conflicts of law provisions thereof."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.74 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                    Step 4                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000180 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6334     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59251    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.125000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.121917 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.735698 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m14.197668[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m1.018165 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m Representation - Individual represents and warrants that any testimonial or review provided reflects her own honest opinions, findings, beliefs, or experiences. Individual represents that she is a bona fide user of Lifeway products and/or services. 8. Indemnification - Individual agrees to indemnify, defend and hold harmless Lifeway from and against any and all claims, actions, causes or other expenses incurred arising from any misrepresentations or false statements made by the Individual in the Marketing Materials. 9. Compensation (a) In consideration of the rights granted by Individual hereunder, Lifeway agrees to pay Individual a royalty (the "Royalty") equal to $0.02 for each Lifeway product or individual item sold by Lifeway during each calendar month of the Term bearing Individual's first name, last name or other identifying personal characteristics; provided, however, the Royalty will cease being paid upon the death of Individual. Notwithstanding anything to the contrary herein, the Royalty will not exceed $50,000 in any month. All undisputed Royalty payments shall be made in U.S. dollars in cash or to the order of Individual and shall be due and payable within thirty (30) days after the end of each calendar month for sales during the previous month. (b) All amounts due under this Agreement are net of any applicable taxes, duties, fees or governmental charges, including without limitation, transfer tax, sales tax, use tax, consumption tax, value-added tax, excise tax, import tax, export tax, and custom duties (collectively "Taxes"). Accordingly, Lifeway will be sole<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a termination for convenience provision. Termination rights under this agreement are restricted to specified cause-based events. The parties are bound for the full contract term absent a qualifying termination trigger.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 3.22 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 5                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000175[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6246    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59453   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.150000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.122701[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m3.221985[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m6.217851[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.854935[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33miency, the amount will be charged as an indebtedness against the contract with interest compounded at the rate of 5% per year.
+[0m[33m
+[0m[33mMEMBERSHIP. The person(s) named as the Insured(s) or the Annuitant(s) is a benefit member of the Society. Rights and privileges of membership are set forth in the Articles of Incorporation and Bylaws of the Society. These rights and privileges are separate from the ownership of this contract.
+[0m[33m
+[0m[33mDIVIDENDS. Each year, we will determine our divisible surplus. This contract's share, if any, will be credited as a dividend. Since we do not expect this contract to contribute to divisible surplus, it is not expected that any dividends will be credited.
+[0m[33m
+[0m[33mDIVIDEND OPTIONS. If dividends are credited after premiums can no longer be paid under this contract, dividends will be paid in cash. Otherwise, dividends will be applied under the Payment of Premium option unless the Cash option has been chosen in writing.
+[0m[33m
+[0m[33mCash. Dividends are paid in cash.
+[0m[33m
+[0m[33mPayment of Premium. Dividends are applied as payment of a Net Premium. VB-TL-TFFL (18) page TL-1 @TL18#AA
+[0m[33m
+[0m[33mSource: THRIVENT VARIABLE INSURANCE ACCOUNT B, N-6, 7/1/2019
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mContract Number: ENDORSEMENT (continued)
+[0m[33m
+[0m[33mThe following provisions of this contract are amended:
+[0m[33m
+[0m[33mDEFINITIONS
+[0m[33m
+[0m[33mThe DEFINITIONS section of the contract is amended to include the following:
+[0m[33m
+[0m[33mService Center. Where this contract is administered. Our Service Center address is 4321 North Ballard Road, Appleton, WI 54919-0001.
+[0m[33m
+[0m[33mAnd in the DEFINITIONS section, the definition:
+[0m[33m
+[0m[33mWe, Our, Us. Lutheran Brotherhood Variable Insurance Products Company.
+[0m[33m
+[0m[33mWhich prev<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a termination for convenience provision. Termination rights under this agreement are restricted to specified cause-based events. The parties are bound for the full contract term absent a qualifying termination trigger.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.84 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 6                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000170[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m5982    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m57923   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.175000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.119479[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.843023[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m5.322136[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.872169[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m or required. In any such event, the Party (i) shall timely notify the other Party so that it may intervene in response to such order or take action to protect its interests (in which event such Party will cooperate in such effort), or (ii) if timely notice cannot be given, shall seek to obtain a protective order or confidential treatment from the court or government for such information.
+[0m[33m
+[0m[33m5.5 Defend Trade Secrets Act. Notwithstanding anything in this agreement to the contrary, a receiving Party is hereby notified in accordance with the US Defend Trade Secrets Act of 2016 that it will not be held criminally or civilly liable under any US federal or state trade secret law for the disclosure of a trade secret that: (x) is made (i) in confidence to a federal, state, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (y) is made in a complaint or other document that is filed under seal in a lawsuit or other proceeding.
+[0m[33m
+[0m[33m5.6 Trading in Securities. Supplier acknowledges that it is aware, and agrees to advise its directors, officers, employees, agents and representatives who are informed as to the matters which are the subject of this Agreement, that the United States securities laws prohibit any person who has material, non-public information concerning PNC, its parent and affiliate companies including BellRing Brands, Inc. and Post Holdings, Inc. from purchasing or selling securities of those companies or from communicating such information to any other per<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mAfter reviewing the agreement's termination section, I find no provision for termination at will or for convenience. The contract may only be terminated upon material breach, default, or by mutual written consent.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 4.68 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 7                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000165[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6098    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58870   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.200000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.118913[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m4.675388[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m6.779751[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.789293[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement contain an Exclusivity provision? If so, describe the exclusive rights granted.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mtor will not have the power to award punitive or exemplary damages, or any damages excluded by, or in excess of, any damage limitations expressed in this Agreement.  Issues of arbitrability will be determined in accordance solely with the federal substantive and procedural laws relating to arbitration; in all other respects, the arbitrator will be obligated to apply and follow the substantive law of the Commonwealth of Pennsylvania.
+[0m[33m
+[0m[33m    8.3.  Equitable Relief.  Notwithstanding anything to the contrary in this Agreement, in the event of an alleged violation of Article 9 of this Agreement by either Party, the Party alleging such a violation may seek temporary and permanent injunctive or other appropriate equitable relief from any court of competent jurisdiction pending appointment of an arbitrator.  The Party requesting such relief shall simultaneously file a demand for arbitration of the dispute, and shall request that the AAA proceed under its rules for an expedited hearing.
+[0m[33m
+[0m[33m    8.4.  Costs. Unless the arbitrator, if any, determines otherwise, each Party will bear its own attorneys' fees and other costs associated with the negotiation and arbitration provided for by this Article <|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not contain an Exclusivity provision. The rights granted are non-exclusive.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 3.66 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 8                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000160[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6111    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59138   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.225000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.122014[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m3.662611[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m8.596475[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.688888[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.supervised.train:344 [INFO] Starting epoch 1
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement include a limitation or cap on liability? If so, describe the cap amount and scope.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m and scheduled date and location for delivery) and (ii) FDA guaranty letters and other similar written assurances in Seller's standard forms certifying that a product complies with Applicable Laws issued by Seller to Buyers and other U.S. customers in the ordinance course of business during the Term. b. Exclusion of Indirect Damages; Waiver of Claim for Insured Damage or Loss. A Party that breaches this Agreement will only be liable to the other Party for direct damages arising from the breach. Each Party waives any right to recover consequential, incidental, indirect, exemplary, punitive or any other types of indirect damages from the other Party for a breach of this Agreement. Notwithstanding the preceding sentences, this Subsection will not limit the liability of a Party for any amount or type of damages for: (1) the defense and indemnification of an Indemnified Claim on which the Party is the Indemnifying Party; (2) infringement by the Party on the intellectual property of the other Party; (3) the unauthorized disclosure or use by the Party of the Confidential Information of the other Party; (4) payment or reimbursement of any amount expressly required to be paid or reimbursed by the Party under a provision of this Agreement; or (5) the intentional misconduct of the Party in violation of Applicable Laws. c. Force Majeure. A Party will not be considered in breach of this Agreement or liable to the other Party for any interruption or delay in performance under this Agreement to the extent caused by an event outside of the ability of the performing Party to foresee and avoid with the exercise of commercially reasonable efforts (such an event is referred to at times as an event of "Force Majeure"). Examples of events of Force Majeure include, without limitation: natural disasters; war; acts of terrorism; government action; accident; strikes, slowdowns and other labor disputes; shortages in or inability to obtain material, equipment, transportation or labor; any brea<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement includes a Cap on Liability provision that limits the exposure of one or both parties. The clause states: "Each Party waives any right to recover consequential, incidental, indirect, exemplary, punitive or any other types of indirect damages from the other Party for a breach of this Agreement."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting evals
+tinker_cookbook.utils.misc_utils:23 [INFO] evals took 12.70 seconds
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 0.02 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                    Step 9                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m0        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000155 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m5531     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m55822    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.250000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.115992 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m0.020548 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m16.639004[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.690420 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m one (1) regular meeting in each calendar year. Upon the written
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mrequest of two (2) or more of the directors of the Joint Venture
+[0m[33m
+[0m[33m                                    Page 15
+[0m[33m
+[0m[33mCompany specifying the matters to be discussed, the Chairman of the Board shall within thirty (30) days of receipt thereof convene an interim meeting of the Board of Directors. Meetings shall be held at the registered address of the Joint Venture Company or such other address in China or abroad as may be agreed by the Chairman of the Board and the Vice-Chairman of the Board. The Chairman of the Board shall set the agenda for Board meetings after consultation with the Vice-Chairman of the Board and the Chairman shall be responsible for convening and presiding over such meetings. Board meetings may be attended by directors in person or by telephone, video conference or by proxy.
+[0m[33m
+[0m[33mArticle 59
+[0m[33m
+[0m[33mFive (5) directors present in person or by proxy shall constitute a quorum for all meetings of the Board of Directors. If at any properly convened meeting, no quorum is constituted because less than five (5) directors are present in person or by proxy, then the Chairman of the Board may call another meeting with seven (7) days notice to each director. All directors receiving notice of such second meeting shall be deemed to be present at such meeting.
+[0m[33m
+[0m[33mArticle 60
+[0m[33m
+[0m[33mIf a director is unable to attend a Board of Directors meeting, he may issue a proxy and entrust a representative to attend the meeting on his behalf. The representative so entrusted shall have the same rights and powers as the director who entrusted h<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mAfter reviewing the agreement's termination section, I find no provision for termination at will or for convenience. The contract may only be terminated upon material breach, default, or by mutual written consent.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 7.45 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 10                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000150 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6072     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58166    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.275000 [0m[32m [0m│
+│[36m [0m[36mtest/nll                      [0m[36m [0m│[32m [0m[32m0.562061 [0m[32m [0m│
+│[36m [0m[36mtime/evals                    [0m[36m [0m│[32m [0m[32m12.700265[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.119426 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m7.450615 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m20.430138[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.580040 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement include a limitation or cap on liability? If so, describe the cap amount and scope.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mjeure shall promptly notify the other Party hereto (the "Other Party") of the occurrence and particulars of such Force Majeure and shall provide the Other Party, from time to time, with its best estimate of the duration of such Force Majeure and with notice of the termination thereof. The Party so affected shall use its best efforts to avoid or remove such causes of non-performance. Upon termination of Force Majeure, the performance of any suspended obligation or duty shall promptly recommence. Neither Party shall be liable to the Other Party for any direct, indirect, consequential, incidental, special, punitive or exemplary damages arising out of or relating to the
+[0m[33m
+[0m[33m                                                                               9
+[0m[33m
+[0m[33msuspension or termination of any of its obligations or duties under this Agreement by reason of the occurrence of Force Majeure. In the event that Force Majeure has occurred and is continuing for a period of at least six (6) months, the Other Party shall have the right to terminate this Agreement upon thirty (30) days' notice.
+[0m[33m
+[0m[33mXII - PARTNERSHIP/AGENCY; THIRD PARTIES
+[0m[33m
+[0m[33m12.1     None of the provisions of this Agreement shall be deemed to constitute          the relationship of partnership or agency between the Parties, and          neither Party shall have any authority to bind the other Party in any          way except as provided in this Agreement.
+[0m[33m
+[0m[33m12.2     The Parties agree that no third party which is not a Party to this          Agreement is intended to benefit from or shall have any right to          enforce any provision of this Agreement.
+[0m[33m
+[0m[33mXIII - GOVERNING LAW
+[0m[33m
+[0m[33mTHIS AGREEMENT SHALL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE INTERNAL LAWS OF THE STATE OF NEW YORK APPLICABLE TO AGREEMENTS MADE AND TO BE PERFORMED ENTIRELY WITHIN SUCH STATE, WITHOUT REGARD TO THE CONFLICTS OF LAW PRINCIPLES OF SUCH STATE OTHER THAN SECTIONS 5-1401 OF THE NEW YORK GENERAL
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mOBLIGATIONS LAW.
+[0m[33m
+[0m[33mEach Party irrevocably submits to<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement includes a Cap on Liability provision that limits the exposure of one or both parties. The clause states: "Neither Party shall be liable to the Other Party for any direct, indirect, consequential, incidental, special, punitive or exemplary damages arising out of or relating to the
+[0m[32m
+[0m[32m                                                                               9
+[0m[32m
+[0m[32msuspension or termination of any of its ob"<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.91 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 11                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000145[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6133    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59247   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.300000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.120553[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.910697[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m9.623476[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.508330[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mformation" about Aduro or companies working with Aduro during the course of performing Services under this Agreement. Consultant acknowledges that it is illegal to buy or sell Aduro's stock or the stock of companies working with Aduro, on the basis of "material non-public information." It is also illegal to pass such information on to others who use it to buy or sell Aduro stock. Consultant is subject to and will comply with Aduro's Insider Trading and Trading Window Policy.
+[0m[33m
+[0m[33m10. Miscellaneous. This Agreement shall be construed and enforced in accordance with the laws of the State of California, without regard to the conflict of law principles of California or any other jurisdiction. This Agreement contains the entire agreement and understanding of the parties relating to the subject matter hereof and merges and supersedes all prior discussions, agreements and understandings of every nature between them with respect to the subject matter hereof. For the avoidance of doubt, this Agreement does not supersede or in modify in anyway any other written agreement between the parties. This Agreement may not be changed or modified, except by an agreement in writing signed by both of the parties hereto. The obligations of Consultant as set forth herein, other than Consultant's obligations to perform the Project, shall survive the termination of Consultant's engagement with Aduro. If any provision of this Agreement is found to be illegal or unenforceable, the other provisions of this Agreement shall remain effective and enforceable to the greatest extent permitted by law. This Agreement shall not be assignable by Consultant. This Agreement may be executed in any number of counterparts, and each such counterpart shall be deemed to be an original instrument, but all such counterparts together shall constitute but one agreement.
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mADURO BIOTECH, INC. CONSULTANT
+[0m[33m
+[0m[33mBy: /s/ Stephen T. Isaacs By: /s/ Andrea van Elsas Name: Stephen T. Isaacs Name: Andrea van Elsas Title: President a<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement is governed by the following law: "This Agreement shall be construed and enforced in accordance with the laws of the State of California, without regard to the conflict of law principles of California or any other jurisdiction."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.02 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 12                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000140[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m5933    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58140   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.325000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.120794[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.020943[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m4.194165[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.478200[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement include a limitation or cap on liability? If so, describe the cap amount and scope.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33ms thereof which are returned to it within the applicable warranty period, provided that the Products have not been altered or repaired other than with authorization from WLI and by its approved procedures; that the Products have not been subjected to misuse, improper maintenance, negligence or accident; that the Products have not been damaged by excessive physical or electrical stress; and that the Products have not had their serial number or any part thereof altered, defaced or removed.
+[0m[33m
+[0m[33m11.2. The warranty and remedies set forth in Exhibit B are exclusive and in lieu of any other warranties or remedies, express or implied, including the implied warranties of merchantability and fitness for intended or particular purpose. The liability of WLI to Power2Ship for any claim whatsoever related to the Products or the Licensed Programs or this Agreement, including any cause of action in contract, tort, or strict liability, shall not exceed the total amount payable under this Agreement by Power2Ship to WLI within the most recent six-month period for the Licensed Programs (if such claim relates to the Licensed Programs), or for the WLI Products (if such claim relates to the WLI Products). Under no circumstances shall WLI be liable to Power2Ship or to any other person or entity for any incidental, special or consequential damages whether arising out of breach of warranty, breach of contract or otherwise even if WLI has been advised of the possibility of such claims or demands.
+[0m[33m
+[0m[33m11.3. To the extent not otherwise provided herein, WLI agrees to defend, indemnify and hold harmless Power2Ship from and against (a) any claim by a third party that a Product supplied hereunder did not conform to WLI's warranty when received by Power2Ship or that WLI failed on request to provide warranty service in accordance with WLI's applicable warranty statement or (b) any claim arising under Section 14 of this Agreement. Power2Ship shall be reimbursed for any actual loss, liability or damage suffe<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement includes a Cap on Liability provision that limits the exposure of one or both parties. The clause states: "The warranty and remedies set forth in Exhibit B are exclusive and in lieu of any other warranties or remedies, express or implied, including the implied warranties of merchantability and fitness for intended or particular purpose."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.09 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 13                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000135[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6518    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m60230   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.350000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.122240[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.089234[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m4.376311[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.375038[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mnd deep systems.  The effective term is 12 months beginning March 1, 2005 and ending February 28, 2006.
+[0m[33m
+[0m[33mIncluded Monthly Services
+[0m[33m
+[0m[33mSystem Administration
+[0m[33m
+[0m[33mManagement of SMTP, IMAP, DNS, SQL database and HTTP server software and systems for the AstroNutrition.com domain and web site.  This includes regular off-site backups of the website itself and the database.
+[0m[33m
+[0m[33mChange Management
+[0m[33m
+[0m[33mManagement of site source code and integration of contributed software updates and bug fixes into zencart is included.
+[0m[33m
+[0m[33mPersonal Technical Support
+[0m[33m
+[0m[33m24 x 7 emergency phone support and 1-business-day email response on non-critical issues.
+[0m[33m
+[0m[33mIncludes a 99 percent server uptime guarantee.
+[0m[33m
+[0m[33mAvailable Professional Services
+[0m[33m
+[0m[33mProject Management
+[0m[33m
+[0m[33mSupport of external development is charged at a rate of $55 CAD per hour.
+[0m[33m
+[0m[33mCustom Software Development
+[0m[33m
+[0m[33mNew code enhancing the functionality of the system is charged at a rate of $55 CAD per hour.
+[0m[33m
+[0m[33mTerms of Agreement
+[0m[33m
+[0m[33mManaged hosting fees are $175 per month for a period of 12 months.  This includes up to 10 G of bandwidth, with overages at $20 for each 1 G beyond 10 in any given month. The billing cycle is the 1st of each month.
+[0m[33m
+[0m[33mD/WLM/717334.1
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m- 2 -
+[0m[33m
+[0m[33m03/01/05
+[0m[33m
+[0m[33m607-1295 Richards Street   604.684.2255
+[0m[33m
+[0m[33mVancouver, BC V6B1B7   deep@rrt.ca   deep systems
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mCo-located Facilities
+[0m[33m
+[0m[33mServers are co-located at 700 West Georgia in downtown Vancouver on UPS and backup generator power.
+[0m[33m
+[0m[33mServer Software
+[0m[33m
+[0m[33m- FreeBSD 5 Operating System - Apache 2 HTTP Server - MySQL 4 Database Server - AWStats Advancd Web Stats Package - WebDAV interface for external developers - Subversi<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a termination for convenience provision. Termination rights under this agreement are restricted to specified cause-based events. The parties are bound for the full contract term absent a qualifying termination trigger.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 14.23 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 14                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000130 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6381     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m60026    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.375000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.124958 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m14.233141[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m16.588766[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.388511 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.13 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m by the Company in accordance with this Agreement constitute sufficient consideration to the Executive for the performance of his obligations under this clause 14 including, for the avoidance of doubt, the waiver of or covenant not to assert any moral rights that he may have. 14.9 This clause 14, and the rights and obligations of the parties contained herein, shall survive expiry of this Agreement, or its termination, for any reason. 11
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mTable of Contents
+[0m[33m
+[0m[33m15. TERMINATION OF EMPLOYMENT 15.1 The Appointment may be terminated by either party giving the other at least 12 months' notice in writing. 15.2 The Company may in its sole and absolute discretion (whether or not any notice of termination has been given under sub clause 15.1) terminate this Agreement at any time and with immediate effect by giving notice in writing to the Executive that the Company is exercising its rights pursuant to this clause 15. If the Company elects to terminate the Executive's employment in this way, it will make, within 30 days, either the first instalment (of equal monthly instalments) of a, or an entire, payment in lieu of notice (Payment in Lieu) equal to the basic salary, benefit allowance and any benefits, as at the Termination Date, which the Executive would have been entitled to receive under this Agreement during the notice period referred to at sub clause 15.1 (or, if notice has already been given, during the remainder of the notice period), less all relevant deductions for income tax and National Insurance contributions. For the avoidance of doubt, the Payment in Lieu shall not include any element in relation to: (a) any bonus or discretionary payment(s) that might otherwise have been due during the period for which the Payment in Lieu is made; and (b) any payment in respect of any holiday entitlement that would have accrued during the period for which the Payment in Lieu is made. 15.3 The Company may pay any sums due under sub clause 15.2 in equal monthly instalments until <|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract includes a termination for convenience clause. Specifically, the agreement provides that the contract may be terminated at will. The operative language is: "The Appointment may be terminated by either party giving the other at least 12 months' notice in writing."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.55 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 15                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000125 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6042     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58627    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.400000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.122656 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.553173 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m16.050880[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.277662 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.13 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mobtain the consent of Franchisor to any security interests to be granted by Developer in the assets or business of the El Pollo Loco® Restaurant to lenders or other financing sources in advance of any agreement to provide those security interests to such third parties;
+[0m[33m
+[0m[33mc. All in-term and post-term restrictive covenants; and
+[0m[33m
+[0m[33md. All territorial rights, options and rights of first refusal retained by Franchisor under the franchise agreement.
+[0m[33m
+[0m[33m10. Termination by Developer; Expiration Date.
+[0m[33m
+[0m[33m10.1. This Agreement shall terminate immediately upon El Pollo Loco's receipt of Developer's notice to terminate. In such event, the Development Fee shall be forfeited to Franchisor in consideration of the rights granted in the Territory up to the time of termination. Notwithstanding any provision to the contrary contained herein, unless earlier terminated by either party, this Agreement shall expire on ______, 20___, and all rights of Developer herein shall cease and all unapplied or unused Development Fees paid pursuant to Section 3 hereof shall be forfeited to Franchisor.
+[0m[33m
+[0m[33m11. Events of Default.
+[0m[33m
+[0m[33m11.1. The following events shall constitute a default by Developer, which shall result in El Pollo Loco's right to declare the immediate termination of this Agreement.
+[0m[33m
+[0m[33ma. Failure by Developer to meet the requirements of the Development Schedule within the time periods specified therein, including failure by Developer to meet the Site Commitment Date or Opening Date for each site for an El Pollo Loco® Restaurant in a timely manner as set forth in Exhibit "B" and Section 2 above.
+[0m[33m
+[0m[33mb. Any assignment, transfer or sublicense of this Agreement by Developer without the prior written consent of El Pollo Loco.
+[0m[33m
+[0m[33mc. Any violation by Developer of any covenant, term, or condition of any note or other agreement (including any El Pollo Loco® Franchise Agreement) between Developer and Franchisor (or an affiliate of El Pollo Loco), the effect of which is to allow Franchisor to terminate (or accelerate <|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement contains a Termination for Convenience provision. The relevant language states: "This Agreement shall terminate immediately upon El Pollo Loco's receipt of Developer's notice to terminate." This grants the terminating party the right to end the agreement, without the need to demonstrate cause or material breach.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 4.86 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 16                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000120[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6256    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58308   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.425000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.125353[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m4.857462[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m6.682013[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.323752[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this contract restrict assignment of rights or obligations? If so, describe the restrictions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33ml damages, costs, expenses, and other liabilities, including reasonable attorney's fees and court costs, incurred in connection with any third-party claim, action or proceeding arising from the negligence or intentional misconduct of Bravatek or breach of Bravatek of any of its obligations under this Agreement.   11) Modifications   No changes or modifications of this Agreement or any of its terms shall be deemed effective unless in writing and executed by the parties hereto.   12) Assignment   This Agreement shall not be assignable by either party without the prior written consent of the other party.
+[0m[33m
+[0m[33m 4
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m  13) Entire Agreement   This Agreement represents the complete and entire understanding between the parties regarding the subject matter hereof and supersedes all prior negotiations, representations, or agreements, either written or oral, regarding this subject matter.       This Agreement shall not be considered accepted, approved or otherwise effective until signed by the appropriate parties.     Bravatek Technologies, Inc.  Sibannac, Inc.     By: /s/ Thomas A.Cellucci  By: /s/ David Mersky     Name: Thomas A. Cellucci  Name: David Mersky     Title: Chairman & CEO  Chief Executive Officer     Date: November 30, 2017  Date: November 30, 2017
+[0m[33m
+[0m[33m 5<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement contains an Anti-Assignment clause restricting the transfer of rights or obligations. The provision states: "This Agreement shall not be assignable by either party without the prior written consent of the other party."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.18 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 17                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000115[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6366    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58845   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.450000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.127882[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.179150[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m7.302917[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.315088[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mially similar terms, including price, that Antares has with such Subcontractor or Second Source Supplier(s) (as the case may be). AMAG's right to purchase Devices, Components, Products, sample Products and/or Trainers directly from Antares' Subcontractor(s) or Second Source Supplier(s) shall continue to [***].
+[0m[33m
+[0m[33m(c) Provided that (i) AMAG and Antares have agreed to the terms of an Alternate Arrangement, or (ii) AMAG commences purchasing Devices, Components, Products, sample Products and/or Trainers directly from Antares' Subcontractors or Second Source Supplier(s) pursuant to the terms of Section 3.10(b), AMAG's election of its right to purchase Devices, Components, Products, sample Products and/or Trainers directly from Antares' Subcontractor(s) or Second Source Supplier(s) under this Section 3.10 shall be AMAG's sole and exclusive remedy, and Antares' sole liability, with respect to Antares' failure to supply such Devices, Components, Products, sample Products and/or Trainers for the reasons specified in Section 3.10(a); provided, that, if AMAG does not elect such right, AMAG shall not be prohibited from exercising all other rights available to AMAG under this Agreement and at law.
+[0m[33m
+[0m[33mARTICLE 4  PRICE AND PAYMENT
+[0m[33m
+[0m[33m4.1 Prices.
+[0m[33m
+[0m[33m(a) During the Term, Antares or its Subcontractor shall deliver Products, sample Products and Trainers ordered by AMAG in accordance with this Agreement at the Transfer Prices set forth on Exhibit D.
+[0m[33m
+[0m[33m(b) [***].
+[0m[33m
+[0m[33m4.2 Invoices and Payment.
+[0m[33m
+[0m[33m[***].
+[0m[33m
+[0m[33m4.3Records; Financial Audit Request. With respect to audits of Antares' records relating to the establishm<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a termination for convenience provision. Termination rights under this agreement are restricted to specified cause-based events. The parties are bound for the full contract term absent a qualifying termination trigger.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 4.22 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 18                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000110[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6261    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58400   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.475000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.119372[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m4.217312[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m6.650044[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.238162[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.supervised.train:344 [INFO] Starting epoch 2
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this contract include a Non-Compete clause? If present, describe the scope, duration, and geographic limitations.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m its Managing Member By: Värde Partners, Inc., its General Partner
+[0m[33m
+[0m[33mBy: /s/ David A. Marple Name: David A. Marple Title: General Counsel
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mTHE VÄRDE SKYWAY MASTER FUND, L.P.
+[0m[33m
+[0m[33mBy: The Värde Skyway Fund G.P., LLC, its General Partner By: The Värde Skyway Fund UGP, LLC, its General Partner By: Värde Partners, L.P., its Managing Member By: Värde Partners, Inc., its General Partner
+[0m[33m
+[0m[33mBy: /s/ David A. Marple Name: David A. Marple Title: General Counsel
+[0m[33m
+[0m[33mTHE VÄRDE SKYWAY FUND G.P., L.P.
+[0m[33m
+[0m[33mBy: The Värde Skyway Fund UGP, LLC, its General Partner By: Värde Partners, L.P., its Managing Member By: Värde Partners, Inc., its General Partner
+[0m[33m
+[0m[33mBy: /s/ David A. Marple Name: David A. Marple Title: General Counsel
+[0m[33m
+[0m[33mTHE VÄRDE SKYWAY FUND UGP, LLC
+[0m[33m
+[0m[33mBy: Värde Partners, L.P., its Managing Member By: Värde Partners, Inc., its General Partner
+[0m[33m
+[0m[33mBy: /s/ David A. Marple Name: David A. Marple Title: General Counsel
+[0m[33m
+[0m[33mTHE VÄRDE FUND XII (MASTER), L.P.
+[0m[33m
+[0m[33mBy: The Värde Fund XII G.P., L.P., its General Partner By: The Värde Fund XII UGP, LLC, its General Partner By: Värde Partners, L.P., its Managing Member By: Värde Partners, Inc., its General Partner
+[0m[33m
+[0m[33mBy: /s/ David A. Marple Name: David A. Marple Title: General C<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a Non-Compete clause. The parties are not restricted from engaging in competitive activities.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting evals
+tinker_cookbook.utils.misc_utils:23 [INFO] evals took 13.16 seconds
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 0.01 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 19                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m1        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000105 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6207     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59209    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.500000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.115759 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m0.013979 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m17.648313[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.231916 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement contain an Exclusivity provision? If so, describe the exclusive rights granted.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mSchedule 13 G CUSIP No. 30734W208 EXHIBIT 1 JOINT FILING STATEMENT PURSUANT TO RULE 13d-1(k)
+[0m[33m
+[0m[33mThe undersigned acknowledge and agree that the foregoing statement on this Schedule 13G is filed on behalf of each of the undersigned and that all subsequent amendments to this statement on Schedule 13G shall be filed on behalf of each of the undersigned without the necessity of filing additional joint acquisition statements. The undersigned acknowledge that each shall be responsible for the timely filing of such amendments and for the completeness and accuracy of the information concerning him or it contained herein or therein, but shall not be responsible for the completeness and accuracy of the information concerning the others, except to the extent that he or it knows or has reason to believe that such information is inaccurate.
+[0m[33m
+[0m[33mDATED: April 8, 2020 SCULPTOR CAPITAL LP
+[0m[33m
+[0m[33mBy: /s/ Thomas Sipp Thomas Sipp Chief Financial Officer SCULPTOR CAPITAL HOLDING CORPORATION
+[0m[33m
+[0m[33mBy: /s/ Thomas Sipp Thomas Sipp Chief Financial Officer SCULPTOR MANAGEMENT, INC.
+[0m[33m
+[0m[33mBy: /s/ Thomas Sipp Thomas Sipp Chief Financial Officer SCULPTOR MASTER FUND LTD
+[0m[33m
+[0m[33mBy: /s/ Thomas Sipp Thomas Sipp Chief Financial Officer<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not contain an Exclusivity provision. The rights granted are non-exclusive.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 10.55 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 20                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000100 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6163     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58254    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.525000 [0m[32m [0m│
+│[36m [0m[36mtest/nll                      [0m[36m [0m│[32m [0m[32m0.213424 [0m[32m [0m│
+│[36m [0m[36mtime/evals                    [0m[36m [0m│[32m [0m[32m13.155869[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.119846 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m10.553045[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m23.990749[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.243770 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mon's participation in the promotion does not constitute an endorsement of the products or services of Go Call nor does Go Call's participation in the promotion constitute an endorsement of PageMaster Corporations or any third party's products or services.
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m10.     Force Majeure         -------------
+[0m[33m
+[0m[33m         Neither party will be responsible for any delay or failure in performance of any part of&bbsp;this Agreement to the extent that such delay or failure is caused by any event beyond its control, which may include, but not be limited to, fire, flood, explosion, war, strike, embargo, government requirement, civil or military authority, and acts of God ("Conditions"). If any such Condition occurs, the party delayed or unable to perform shall promptly give notice to the other party and, if such Condition remains at the end of thirty (30) days thereafter, the party affected by the other party's delay or inability to perform may elect to terminate or suspend this Agreement or part thereof, and resume performance of this Agreement once the Condition ceases, with an option for the affected party to extend the period of this Agreement up to the length of time the Condition endured. PageMaster Corporation make no warranties, either express or implied, concerning the pagers or the transmission of pages by the airtime service provider, including warranties of merchantability or fitness for particular purpose. The parties agree that
+[0m[33m
+[0m[33mPageMaster Corporation shall not be liable for service interruptions in the telecommunications industry, capacity constraints or related problems, o<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mAfter reviewing the agreement's termination section, I find no provision for termination at will or for convenience. The contract may only be terminated upon material breach, default, or by mutual written consent.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.74 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 21                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000095 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6263     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58467    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.550000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.124886 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.743323 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m12.560209[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.185870 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.19 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mFILIATE AGREES THAT, IN INTERPRETING THIS AGREEMENT, NO WEIGHT SHALL BE PLACED UPON THE FACT THAT THIS AGREEMENT HAS BEEN DRAFTED BY CHASE, AND IT SHALL NOT ASSERT THAT THIS AGREEMENT IS UNENFORCEABLE OR INVALID ON THE GROUNDS THAT IT IS A CONTRACT OF ADHESION, THAT IT IS UNCONSCIONABLE, OR ANY SIMILAR THEORY. AFFILIATE UNDERSTANDS THAT CHASE MAY AT ANY TIME (DIRECTLY OR INDIRECTLY) SOLICIT CUSTOMER REFERRALS ON TERMS THAT MAY DIFFER FROM THOSE CONTAINED IN THIS AGREEMENT.   23. Governing Law   This Agreement will be governed in all respects by the laws of the State of Delaware, including its conflict with law provisions.   Accept.   Appendix   List of Restricted Trademark Terms   Partner Restricted Trademark Terms Chase Brand Add Chase as a negative Keyword to your Search strategy.   In addition, the following terms are prohibited: Chase, Chase bank, www.chase.com, www.creditcardsatchase.com, www.chasecreditcard.com, chase.com, creditcardsatchase.com, chasecreditcard.com, chase credit card, chase credit cards, Chase Freedom, Freedom Card   AARP AARP.org, AARP.com, AARP membership, AARPmagazine.com, AARPhealthcare.com, AARP foundation, AARP passport, www.travelocity.com/AARP, AARP Bulletin, American Association of Retired Persons, AARP Insurance, AARP partner, AARP providers, AARP advocacy, Segunda Juventud, AARP Hot Deals Amazon Amazon, Amazon.com, www.amazon.com, Amazon Books, Amazon DVD, Amazon Movies, Amazon Music Borders Borders, Borders Stores, Borders Books, www.borders.com, www.bordersbooks.com Waldenbooks, Waldenbooks Stores, www.waldenbooks.com, www.waldenbooksstores.com
+[0m[33m
+[0m[33mSource: CREDITCARDS.COM, INC., S-1, 8/10/2007
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m  British Air British Airways, British Air, www.britishairways.com, www.ba.com, ba, Continental See Continental Tab Disney See "Disney" Tab Hess Hess, www.hess.com, Amerada Holiday Inn/Priority Club Holiday Inn, Holiday Inn Express, Priority Club, IHG, www.ichotelsgroup.com, InterContinental, InterContinental Hotels Group, Crowne Plaza, H<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement is governed by the following law: "This Agreement will be governed in all respects by the laws of the State of Delaware, including its conflict with law provisions."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.71 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 22                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000090[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m5836    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m57796   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.575000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.120424[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.714793[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m3.788219[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.162996[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement include a limitation or cap on liability? If so, describe the cap amount and scope.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mnd HTTP server software and systems for the AstroNutrition.com domain and web site.  This includes regular off-site backups of the website itself and the database.
+[0m[33m
+[0m[33mChange Management
+[0m[33m
+[0m[33mManagement of site source code and integration of contributed software updates and bug fixes into zencart is included.
+[0m[33m
+[0m[33mPersonal Technical Support
+[0m[33m
+[0m[33m24 x 7 emergency phone support and 1-business-day email response on non-critical issues.
+[0m[33m
+[0m[33mIncludes a 99 percent server uptime guarantee.
+[0m[33m
+[0m[33mAvailable Professional Services
+[0m[33m
+[0m[33mProject Management
+[0m[33m
+[0m[33mSupport of external development is charged at a rate of $55 CAD per hour.
+[0m[33m
+[0m[33mCustom Software Development
+[0m[33m
+[0m[33mNew code enhancing the functionality of the system is charged at a rate of $55 CAD per hour.
+[0m[33m
+[0m[33mTerms of Agreement
+[0m[33m
+[0m[33mManaged hosting fees are $175 per month for a period of 12 months.  This includes up to 10 G of bandwidth, with overages at $20 for each 1 G beyond 10 in any given month. The billing cycle is the 1st of each month.
+[0m[33m
+[0m[33mD/WLM/717334.1
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m- 2 -
+[0m[33m
+[0m[33m03/01/05
+[0m[33m
+[0m[33m607-1295 Richards Street   604.684.2255
+[0m[33m
+[0m[33mVancouver, BC V6B1B7   deep@rrt.ca   deep systems
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mCo-located Facilities
+[0m[33m
+[0m[33mServers are co-located at 700 West Georgia in downtown Vancouver on UPS and backup ge<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a specific cap on liability. The parties' liability exposure is not expressly limited by a monetary cap or formula.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.45 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 23                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000085[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6231    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59297   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.600000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.190830[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.447929[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m4.496064[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.172522[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.13 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this contract include a Non-Compete clause? If present, describe the scope, duration, and geographic limitations.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mnical services as well as technical consultancy to Party A and its subsidiaries. Party A shall not establish any same or similar cooperative relationship with any third party in respect of such businesses nor shall it make any same or similar arrangement, unless with the prior written consent of Party B.
+[0m[33m
+[0m[33m  2.2 Party A irrevocably undertakes that it will make best efforts to assist and endeavor to achieve the exclusive operation of thecooperative business to the extent permitted by laws.
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m2.3 Party A irrevocably undertakes that, without Party B's consent, Party A shall not conduct any other business or make any commercial arrangement, including without limitation being engaged in or otherwise participating in any commercial activities and businesses independently or together with any other person or entity, nor shall it carry out any activities that may be competitive with or cause adverse effect to Party B's business.
+[0m[33m
+[0m[33m  3. Party B's Services
+[0m[33m
+[0m[33mParty B undertakes to provide the following technical consultancy and services to Party A and its subsidiaries in respect of the cooperative business (collectively referred to as "Party B's Services"):
+[0m[33m
+[0m[33m  3.1 Research, development, production, test, operation and maintenance, upgrade and other services of relevant technology;
+[0m[33m
+[0m[33m  3.2 Development, construction, operation and maintenance, upgrade and other services of relevant internet platform and system;
+[0m[33m
+[0m[33m  3.3 Design the relevant tour products plan, and provide relevant training, implementation and upgrade and other services;
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m  3.4 Consultancy services related to sale and promotion of tour products;
+[0m[33m
+[0m[33m  3.5 Other services as agreed by the Parties.
+[0m[33m
+[0m[33mParty A agrees that Party B may, at its own discretion, provide the aforementioned Party B's Services to Party A and its subsidiaries, or purchase the required services from any third party and provide the services to Party A and its subsidiaries.
+[0m[33m
+[0m[33mParty A shall cause its subsidiaries to accept Party B's Services. The Parties<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement includes a Non-Compete provision restricting competitive activities. The relevant language states: "Party A irrevocably undertakes that, without Party B's consent, Party A shall not conduct any other business or make any commercial arrangement, including without limitation being engaged in or otherwise participating in any commercial activities and businesses independently or together with any oth"<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 4.50 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 24                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000080[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6094    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58800   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.625000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.118094[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m4.501898[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m7.220715[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.146469[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement contain an Exclusivity provision? If so, describe the exclusive rights granted.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mot          override  any  applicable  governmental  laws  and  regulations  in the          Country in which the facilities are located.
+[0m[33m
+[0m[33m15.3     Each  Terminal  Party  shall  provide,  within the Country of its Cable          Station,  connection to TAT-14 at the SDH Interface  Equipment  levels,          VC12,  VC3 or VC4  levels,  to  Parties  and  Purchasers  on terms  and          conditions  to be agreed by the  Terminal  Party and the other Party or          Purchaser under a separate agreement.
+[0m[33m
+[0m[33m- --------------------------------------------------------------------------------
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mSeptember 2, 1998                                                        Page 19
+[0m[33m
+[0m[33m15.4     The Terminal  Parties shall, at its own expense,  on or before the RFPA          Date do or cause  to be  done,  all  such  acts  and  things  as may be          necessary  within  its  operating  territory  to provide  and  maintain          throughout the period of this Agreement suitable connection of capacity          in, or  connected  with  capacity  in TAT-14  with  appropriate  inland          communications facilities in its operating Country.
+[0m[33m
+[0m[33m15.5     Upon  request,  each  Terminal  Party  in i<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not contain an Exclusivity provision. The rights granted are non-exclusive.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.53 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 25                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000075[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6299    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58582   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.650000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.126568[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.531807[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m7.301228[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.153357[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33ms Agreement, whether  expressed or implied, is intended to confer any rights or remedies  under or by reason of this Agreement on any persons other than the parties to it and their respective successors and assigns, nor is anything in this Agreement intended to relieve or discharge the obligation or liability of any third persons to any party to this Agreement, nor shall any provision give any third person any right of subrogation or action over or against any party to this  Agreement.
+[0m[33m
+[0m[33m8)      This Agreement shall be governed by, and construed and enforced in accordance with, the laws of the State of California and the laws of Hong Kong.  In the event of a dispute, the parties shall seek mediation at a third country mutually agreed upon.
+[0m[33m
+[0m[33m9)      This Agreement sets forth the entire agreement of the parties hereto with regard to the subject matter hereof and supersedes and replaces all prior agreements, understandings and representations, oral or written, with regard to such matter.
+[0m[33m
+[0m[33m10)     This Agreement may be executed in two or more counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same instrument.
+[0m[33m
+[0m[33mIN WITNESS WHEREOF, the parties have caused this Agreement to be duly executed as of the date hereby written.
+[0m[33m
+[0m[33m/s/ Anthony K. Chan
+[0m[33m
+[0m[33mAnthony K. Chan Chief Executive Officer American Champion Media, Inc.
+[0m[33m
+[0m[33m/s/ He, Li
+[0m[33m
+[0m[33mHe, Li Chief Financial Officer Shun Li De Commerce & Trading Ltd<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement is governed by the following law: "This Agreement shall be governed by, and construed and enforced in accordance with, the laws of the State of California and the laws of Hong Kong."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.54 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 26                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000070[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6254    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59462   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.675000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.121263[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.539586[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m5.352175[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.128629[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.13 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement include a limitation or cap on liability? If so, describe the cap amount and scope.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33min shall be provided subject to Subpart G, Part 284 of the FERC Regulations.   ARTICLE X - RESPONSIBILITY DURING TRANSPORTATION   Except as herein specified, the responsibility for gas during transportation shall be as stated in the General Terms and Conditions of Transporter's FERC Gas Tariff Volume No. 1.   ARTICLE XI - WARRANTIES   11.1 In addition to the warranties set forth in Article IX of the General Terms and Conditions of Transporter's FERC Gas Tariff, Shipper warrants the following:   (a) Shipper warrants that all upstream and downstream transportation arrangements are in place, or will be in place as of the requested effective date of service, and that it has advised the upstream and downstream transporters of the receipt and delivery points under this Agreement and any quantity limitations for each point as specified on Exhibit "A" attached hereto. Shipper agrees to indemnify and hold Transporter harmless for refusal to transport gas hereunder in the event any upstream or downstream transporter fails to receive or deliver gas as contemplated by this Agreement.   (b) Shipper agrees to indemnify and hold Transporter harmless from all suits, actions, debts, accounts, damag<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a specific cap on liability. The parties' liability exposure is not expressly limited by a monetary cap or formula.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.52 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 27                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000065[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6081    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58709   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.700000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.120427[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.516086[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m4.343549[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.173835[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this agreement contain an Exclusivity provision? If so, describe the exclusive rights granted.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m acting as adviser or sub-adviser with respect to such Accounts. NOW, THEREFORE, the parties hereto, intending to be legally bound, agree as follows: 1. Second Amendment to Exhibit A to Services Agreement. Exhibit A to the Services Agreement shall be, and here by is, supplemented with the following: "3. Equity Trading and Transaction Settlement. The equity trading desks execute buy and sell order based on instructions provided by affiliated advisers. The trading staff either places orders electronically or contacts brokers to place orders, find liquidity and seek price levels. Upon completion of a transaction, the transaction settlement group works with the broker and the account custodian to ensure timely and accurate exchange of securities and monies. 4. Fundamental Analysis. The equity investment analysts provide independent research and analysis of specific companies within a sector. Typically, analysis includes review of published reports, interviews of company management, on-site observation of company operations, and the use of various financial models. In addition, analysts read trade journals, attend industry conferences, and focus on trends within the sector and industry.<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not contain an Exclusivity provision. The rights granted are non-exclusive.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 4.97 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 28                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000060[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6583    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59993   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.725000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.129737[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m4.969168[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m6.758105[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.119998[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.supervised.train:344 [INFO] Starting epoch 3
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.16 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m of this Agreement confidential and          shall not disclose the same&bbsp;to any third party other than (i) by          agreement of the Parties hereto, or (ii) as required by Law or stock          exchange regulation or an order of a competent Governmental or          Regulatory Authority; provided that prior to disclosure pursuant to          (ii) above, the disclosing Party shall - if possible - notify the          nondisclosing Party sufficiently prior to making such disclosure so as          to allow the nondisclosing Party adequate time to take whatever action          it may deem to be appropriate to protect the confidentiality of the          information.
+[0m[33m
+[0m[33m5.3      Neither Party shall make any press release or other public announcement          or other disclosure to third Parties relating to this Agreement without          the prior consent of the other Party, which consent shall not be          unreasonably withheld, except where required by applicable Law;          provided that prior to disclosure, the disclosing Party shall notify          the nondisclosing Party sufficiently prior to making such disclosure so          as to allow the nondisclosing Party adequate time to take whatever          action it may deem to be appropriate to protect the confidentiality of          the information.
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m5.4      This Article V shall survive the termination of this Agreement for a          period of ten (10) years, provided, however, that following the          termination of this Agreement LEO shall be free to use all data,          information or other confidential <|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mBased on my review, this agreement does not contain a Termination for Convenience clause. The termination provisions are limited to for-cause events such as material breach or insolvency. Neither party has a unilateral right to terminate without demonstrating cause.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting evals
+tinker_cookbook.utils.misc_utils:23 [INFO] evals took 6.29 seconds
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 0.02 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 29                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m2        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000055 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6218     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59157    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.750000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.124860 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m0.021007 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m11.585630[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.120366 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this contract contain a Change of Control provision? If so, describe the triggering events and consequences.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m same instrument.
+[0m[33m
+[0m[33mThe execution and filing of this agreement shall not be construed as an admission that the below-named parties are a group or have acted as a group.
+[0m[33m
+[0m[33mDated: July 6, 2020
+[0m[33m
+[0m[33mHPS INVESTMENT PARTNERS, LLC /s/ John Madden Name: John Madden Title: Authorized Signatory HPS MEZZANINE PARTNERS II, LLC By: HPS Investment Partners, LLC, its sole member /s/ John Madden Name: John Madden Title: Authorized Signatory
+[0m[33m
+[0m[33m[Signature Page to Joint Filing Agreement]
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mHPS MEZZANINE PARTNERS II OFFSHORE GP, L.P. By: HPS Partners Holdings II, LLC, its general partner /s/ John Madden Name: John Madden Title: Authorized Signatory MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P. By: HPS Mezzanine Partners II, LLC, its investment manager By: HPS Investment Partners, LLC, its sole member /s/ John Madden Name: John Madden Title: Authorized Signatory MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L /s/ John Madden Name: John Madden Title: Authorized Signatory MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II /s/ John Madden Name: John Madden Title: Authorized Signatory
+[0m[33m
+[0m[33m[Signature Page to Joint Filing Agreement]
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mHPS MEZZANINE PARTNERS II GP, L.P. By: HPS Partners Holdings II, LLC, i<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement does not contain a Change of Control provision. There are no restrictions or notification requirements related to changes in the ownership or controlling interest of either party.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 6.02 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 30                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000050 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6661     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m60669    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.775000 [0m[32m [0m│
+│[36m [0m[36mtest/nll                      [0m[36m [0m│[32m [0m[32m0.138419 [0m[32m [0m│
+│[36m [0m[36mtime/evals                    [0m[36m [0m│[32m [0m[32m6.290481 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.158218 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m6.024081 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m12.635306[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.149062 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this contract restrict assignment of rights or obligations? If so, describe the restrictions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m in it) shall be valid unless it is in writing (which, for this purpose, does not include email) and signed by or on behalf of each of the parties. The expression "variation" includes any variation, supplement, deletion or replacement however effected.
+[0m[33m
+[0m[33m7.4 This Agreement may be executed in any number of counterparts and by the parties to it on separate counterparts, each of which when executed and delivered shall be an original, but all the counterparts together constitute one instrument.
+[0m[33m
+[0m[33m7.5 No Party shall assign (whether absolutely or by way of security and whether in whole or in part), transfer, mortgage, charge or otherwise dispose in any manner whatsoever of the benefit of this Agreement or sub-contract or delegate in any manner whatsoever its performance under this Agreement.
+[0m[33m
+[0m[33m7.6 No term of this Agreement is enforceable under the Contracts (Rights of Third Parties) Act 1999 or otherwise by a person who is not a Party to this Agreement.   8
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m8. Notices.
+[0m[33m
+[0m[33m8.1 A notice (including any approval, consent or other communication) in connection with this Agreement and the documents referred to in it or with any arbitration under this Agreement:
+[0m[33m
+[0m[33m (a) must be in writing in English;
+[0m[33m
+[0m[33m (b) for the avoidance of doubt, must not be sent by electronic mail;
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m(c) must be delivered by hand, fax or courier using an internationally recognised courier company to the address specified below in relation to the Party to whom the notice is addressed, and marked for the attention of the person so specified, or to such other address or fax number or marked for the attention of such other person, as the relevant party may from time to time specify by notice given in accordance with this clause.
+[0m[33m
+[0m[33mThe relevant details of each party at the date of this Agreement are:   OICL
+[0m[33m
+[0m[33mAddress: 2\4 Letnikovskaya street, 115114, Moscow, Russia
+[0m[33m
+[0m[33mFax number:
+[0m[33m
+[0m[33mAttention: Evgeny Dankevich
+[0m[33m
+[0m[33mRuben Aganbegyan\Konstantin Olefir
+[0m[33m
+[0m[33mand
+[0m[33m
+[0m[33mQIWI
+[0m[33m
+[0m[33mAddress: Kennedy 12, Kennedy Business Centre, 2nd floor, P.C. <|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mYes, this agreement contains an Anti-Assignment clause restricting the transfer of rights or obligations. The provision states: "No Party shall assign (whether absolutely or by way of security and whether in whole or in part), transfer, mortgage, charge or otherwise dispose in any manner whatsoever of the benefit of this Agreement or sub-contract or delegate in any manner whatsoever its performance under this Agreement."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.73 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 31                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000045[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m5874    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m57959   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.800000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.121698[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.728775[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m8.013603[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.080490[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this contract include a Non-Compete clause? If present, describe the scope, duration, and geographic limitations.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33m's media and public relations needs and shall cause Prolong to receive prominent mention and display within press kits featuring the Sabco No. 40, 42 and 46 race cars. In each of the 1998, 1999 and year-2000 races in which Prolong is designated as an associate sponsor, Sabco shall fax to Prolong officers on the Monday following the race, race results and a summary of the prior weekend activities.
+[0m[33m
+[0m[33m     *  CONFIDENTIAL PORTIONS OMITTED AND FILED SEPARATELY WITH THE COMMISSION.
+[0m[33m
+[0m[33m         7.  Exclusivity. During the term of this Agreement, Sabco will not             ----------- represent or accept as a primary, secondary, or associate sponsor any other  company reasonably deemed to be competitive with Prolong products.
+[0m[33m
+[0m[33m       8.  Confidentiality. During and after the term of this Agreement, each             --------------- party hereto, its employees and agents agree not to disclose any business  results, trade practices or other business information of the other party, its  employees or agents, which they may learn as a result of the performance of this Agreement.
+[0m[33m
+[0m[33m       9.  Indemnification.            ---------------          A.  Sabco shall indemnify, defend and hold harmless Pro<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a Non-Compete clause. The parties are not restricted from engaging in competitive activities.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 10.52 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 32                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000040 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m5950     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58767    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.825000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.119069 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m10.517194[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m12.503809[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.145260 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mo exhaust          any  inventories,  packaging  and  advertising  materials  bearing  the          "SierraSil"  trademark  and SIERRA  shall have first option to buy back          any inventory at ENVISION's net purchase price.
+[0m[33m
+[0m[33m12.      Independent Contractor Status. The parties acknowledge that ENVISION is          an  independent contractor and  shall  not be deemed to be an employee,          agent, or joint venturer of SIERRA  for any  purpose, including federal          tax purposes.
+[0m[33m
+[0m[33m13.      Warranty.  SIERRA warrants that  the Product shall be free from defects          in  material  and  workmanship  for  the  reasonable  shelf life of the          Product.  In the event of any breach  of this  warranty or in the event          any user of Product  makes a claim that  the  Product  was the cause of          personal injury or property damage  (product  liability claim),  SIERRA          shall indemnify,  defend and hold  ENVISION harmless from any liability          occasioned  by a breach  of  warranty  or  a product  liability  claim.          SIERRA  warrants  that it carries  general  liability  insurance of not          less than $2 million  per occurrence and product liability insurance of          not less than $5 million  per occurrence  and that,  upon the execution          of this Agreement,  it  will name ENVISION as an additional  insured on          such policies.  SIERRA  further  warrants  that the Product will not be          adulterated or misbranded within the meaning  of any federal, state, or          local law or  regulation  or other  appli<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a termination for convenience provision. Termination rights under this agreement are restricted to specified cause-based events. The parties are bound for the full contract term absent a qualifying termination trigger.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 10.23 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 33                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000035 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6214     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59641    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.850000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.121005 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m10.235660[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m21.009693[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.066778 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mDoes this contract include a Non-Compete clause? If present, describe the scope, duration, and geographic limitations.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mrances of any nature other than the security interests securing the DIP Obligations (as defined in the Final DIP Order) and the Second-Lien Notes. Merchant shall not create, incur, assume or suffer to exist any security interest, lien or other charge or encumbrance upon or with respect to any of the Assets. From and after the Closing, subject to the Wind-Down Budget, Merchant shall perform such tasks and services as are necessary to maintain all of the Assets in salable condition, to preserve the Assets and the economic value thereof, and to maintain good, clear, and marketable title to all of the Assets at all times until all Assets have been sold or otherwise disposed of, and such tasks and services as Purchaser may otherwise reasonably request in connection with the Assets, including but not limited to paying all ad valorem taxes and utilities when due, performing all routine maintenance, cooperating with Purchaser to obtain the refund of all deposits and security deposits, and renewing all necessary licenses and registrations (collectively, all of the foregoing are the "Wind-Down Services").
+[0m[33m
+[0m[33m(e) Merchant has maintained its pricing files in the ordinary course of business, and <|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a Non-Compete clause. The parties are not restricted from engaging in competitive activities.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 0.02 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 34                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000030 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6328     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59235    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.875000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.118476 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m0.017957 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m10.507519[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.111476 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mReview the following contract excerpt and determine whether it contains a Termination for Convenience provision. If present, identify the terminating party, notice period, and any conditions.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mANEA shall assist Supplier, to the extent necessary or relevant, in implementing withdrawals or recalls of Products from the market or other corrective actions related to Products. Upon the receipt by either party of any direction to withdraw or recall any Product from the market from any Governmental or Regulatory Authority having jurisdiction, the receiving party shall notify the other party as soon as practicable in accordance with the terms of this Agreement and the Quality Agreement. With respect to notice to CUTANEA, it should be sent to [ ].com or via phone at [ ]. To the extent any seizure, withdrawal, recall (whether voluntary or involuntary), or corrective action with respect to any Product (collectively, "Product Action") results from the adulteration or contamination (other than any naturally occurring contamination that can be traced back to the Manufacturing process) of Product while in the care and custody of CUTANEA, CUTANEA shall be responsible for the costs of the Product Action. Otherwise, Supplier shall be responsible for all of the costs of the Product Action. 12 [***] = CERTAIN CONFIDENTIAL INFORMATION CONTAINED IN THIS DOCUMENT, MARKED BY BRACKETS, HAS BEEN OMITTED BECAUSE THE INFORMATION (I) IS NOT MATERIAL AND (II) WOULD BE COMPETITIVELY HARMFUL IF PUBLICLY DISCLOSED.
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m7. FORCE MAJEURE The occurrence of an event which materially interferes with the ability of a party to perform its obligations or duties hereunder which is not within the reasonable control of the party affected (or in the case of Supplier, any current manufacturer of the Product)<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis contract does not include a termination for convenience provision. Termination rights under this agreement are restricted to specified cause-based events. The parties are bound for the full contract term absent a qualifying termination trigger.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 9.88 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 35                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000025 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6260     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m57632    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.900000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.116779 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m9.878313 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m10.151990[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.140319 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33men the Parties, attended by representatives of the Parties with decision-making authority regarding the dispute, to attempt in good faith to negotiate a resolution of the dispute. If the Parties are not successful in resolving a dispute within twenty-one (21) days, then, subject to the limitations on remedies set forth in Section 4.1 and Article 7, either Party may pursue whatever rights it has available under this Agreement, at law or in equity.
+[0m[33m
+[0m[33mSection 9.6 Governing Law, Jurisdiction, Venue. THIS AGREEMENT SHALL BE GOVERNED BY AND INTERPRETED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK WITHOUT REGARD TO CONFLICTS OF LAW PRINCIPLES (OTHER THAN SECTION 5-1401 OF THE NEW YORK GENERAL OBLIGATIONS LAW). THE PARTIES HEREBY IRREVOCABLY SUBMIT TO THE EXCLUSIVE JURISDICTION
+[0m[33m
+[0m[33m[***] Confidential Treatment Requested 27
+[0m[33m
+[0m[33mSource: BLOOM ENERGY CORP, DRS/A (on S-1), 3/21/2018
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mOF ANY STATE OR FEDERAL COURT IN NEW YORK COUNTY, NEW YORK WITH RESPECT TO ANY ACTION OR PROCEEDING ARISING OUT OF OR RELATING TO THIS AGREEMENT. EACH PARTY IRREVOCABLY AND UNCONDITIONALLY WAIVES TRIAL BY JURY IN ANY ACTION, SUIT OR PROCEEDING RELATING TO A DISPUTE AND FOR ANY COUNTERCLAIM WITH RESPECT THERETO.
+[0m[33m
+[0m[33mSection 9.7 Counterparts. This Agreement may be executed in two or more counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same instrument. Signatures delivered by facsimile will be considered original signatures, and each Party shall thereafter promptly deliver original signatures to the other Party.
+[0m[33m
+[0m[33mSection 9.8 Interpretation. The articles, section and schedule headings contained in this Agreement are solely for the purpose of reference, are not part of the agreement of the Parties and shall not in any way affect the meaning or interpretation of this Agreement.
+[0m[33m
+[0m[33mSection 9.9 Appendices and Exhibits. Except as otherwise provided in this Agreement, all exhibits and appendices referred to herein are intended to be and hereby a<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement is governed by the following law: "THIS AGREEMENT SHALL BE GOVERNED BY AND INTERPRETED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK WITHOUT REGARD TO CONFLICTS OF LAW PRINCIPLES (OTHER THAN SECTION 5-1401 OF THE NEW YORK GENERAL OBLIGATIONS LAW)."<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 1.95 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 36                    [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue    [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3        [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000020 [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6420     [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128      [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59972    [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.925000 [0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.120759 [0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m1.946210 [0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m12.082810[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.087117 [0m[32m [0m│
+└────────────────────────────────┴───────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.12 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33mion and hereby irrevocably waive any and all objections which they may have with respect to venue in any of the above courts. Notwithstanding the foregoing, this paragraph shall not preclude or limit either Party's rights to pursue actions in the International Trade Commission, or for either Party to pursue an action with respect to a Licensed Patent before a foreign court or governmental agency if neither the federal courts nor the state courts have subject matter jurisdiction over the action. This Agreement, the legal relations between the parties, and any action, whether contractual or non-contractual, instituted by any party with respect to matters arising under or growing out of or in connection with or in respect of this Agreement shall be governed by and construed in accordance with the internal laws of the State of Arizona (U.S.A.), excluding any choice of law rules that may direct the application of the laws of another jurisdiction, and except that questions affecting the construction and effect of any Patent shall be determined by the law of the country in which the Patent has been granted. The parties agree that the United Nations Convention on Contracts for the International Sale of Goods (1980) is specifically excluded from application to this Agreement. THE PARTIES HEREBY EXPRESSLY WAIVE ANY AND ALL RIGHT TO A TRIAL BY JURY WITH RESPECT TO ANY ACTION, PROCEEDING OR OTHER LITIGATION RESULTING FROM OR INVOLVING THE ENFORCEMENT OF THIS AGREEMENT. IN WITNESS WHEREOF, the Parties hereto have caused this Agreement to be executed as of the Effective Date, by their officers, duly authorized. EUTECTIX, LLC LIQUIDMETAL TECHNOLOGIES, INC. By: /s/ Barry D. Russell By: /s/ Isaac Bresnick Name: Barry D. Russell Name: Isaac Bresnick Title: Chief Executive Officer Title: Executive Administrator 23
+[0m[33m
+[0m[33mSource: LIQUIDMETAL TECHNOLOGIES INC, 8-K, 2/5/2020
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33mSchedule 1 Field of Use Restrictions The licenses granted under this Agreement shall be subject to the following ex<|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThis agreement is governed by the following law: "This Agreement, the legal relations between the parties, and any action, whether contractual or non-contractual, instituted by any party with respect to matters arising under or growing out of or in connection with or in respect of this Agreement shall be governed by and construed in accordance with"<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 3.86 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 37                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000015[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6329    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m58966   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.950000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.118172[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m3.865310[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m6.069260[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.144670[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting get_batch
+tinker_cookbook.utils.misc_utils:23 [INFO] get_batch took 0.11 seconds
+tinker_cookbook.supervised.train:259 [INFO] [33m<|im_start|>system
+[0m[33mYou are a contract review assistant specializing in commercial agreements. When asked about specific provisions, provide a detailed analysis based on the contract text provided.<|im_end|>
+[0m[33m<|im_start|>user
+[0m[33mWhat is the governing law for this agreement? Identify the jurisdiction and any dispute resolution mechanisms.
+[0m[33m
+[0m[33mContract excerpt:
+[0m[33my an  amount sufficient to bring the Net Investment Income to zero. If the amount of the waived or reduced advisory fee for any such day is  insufficient to bring the Net Investment Income to zero , the Investment Adviser shall also pay Fund expenses or reimburse the Fund  an amount that, together with the waived or reduced advisory fee, is sufficient to bring the Net Investment Income to zero.
+[0m[33m
+[0m[33m
+[0m[33m
+[0m[33m1.5 Right of Recovery. The Investment Adviser shall have the option to recover the full amount waived, paid or reimbursed (the Expense  Waiver) by the Investment Adviser on any day on which the Fund's Net Investment Income exceeds zero. In no event, however, shall  the Expense Waiver, or any portion thereof, constitute an obligation of the Fund to the Investment Adviser on any such day unless  the Investment Adviser has expressly exercised its right to recover all or a portion of the Expense Waiver on that day, in which case  such portion of the Expense Waiver elected by the Investment Adviser for recovery that day shall then be due and payable. If, and to  the extent, the payment by the Fund to the Investment Adviser of the Expense Waiver would cause the Fund's Net Investment Income  to <|im_end|>
+[0m[33m<|im_start|>assistant
+[0m[33m<think>
+[0m[32mThe agreement does not specify a governing law or choice of law provision.<|im_end|>[0m
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.17 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 38                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000010[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6245    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m59411   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m0.975000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.120198[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.174190[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m6.292109[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.108076[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.utils.misc_utils:20 [INFO] Starting step
+tinker_cookbook.utils.misc_utils:23 [INFO] step took 2.68 seconds
+tinker_cookbook.utils.ml_log:143 [INFO] Wrote metrics to /Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p/metrics.jsonl
+tinker_cookbook.utils.ml_log:195 [INFO] 
+[3m                   Step 39                   [0m
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric                        [0m[1;35m [0m┃[1;35m [0m[1;35mValue   [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━┩
+│[36m [0m[36mepoch                         [0m[36m [0m│[32m [0m[32m3       [0m[32m [0m│
+│[36m [0m[36mlearning_rate                 [0m[36m [0m│[32m [0m[32m0.000005[0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens               [0m[36m [0m│[32m [0m[32m6007    [0m[32m [0m│
+│[36m [0m[36mnum_sequences                 [0m[36m [0m│[32m [0m[32m128     [0m[32m [0m│
+│[36m [0m[36mnum_tokens                    [0m[36m [0m│[32m [0m[32m57504   [0m[32m [0m│
+│[36m [0m[36mprogress                      [0m[36m [0m│[32m [0m[32m1.000000[0m[32m [0m│
+│[36m [0m[36mtime/get_batch                [0m[36m [0m│[32m [0m[32m0.114049[0m[32m [0m│
+│[36m [0m[36mtime/step                     [0m[36m [0m│[32m [0m[32m2.675743[0m[32m [0m│
+│[36m [0m[36mtime/total                    [0m[36m [0m│[32m [0m[32m4.981244[0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll                [0m[36m [0m│[32m [0m[32m0.071599[0m[32m [0m│
+└────────────────────────────────┴──────────┘
+tinker_cookbook.checkpoint_utils:81 [INFO] Saved checkpoints: {'state_path': 'tinker://12e821db-9a36-54fd-8672-2025a60f31dc:train:0/weights/final', 'sampler_path': 'tinker://12e821db-9a36-54fd-8672-2025a60f31dc:train:0/sampler_weights/final'}
+tinker_cookbook.supervised.train:369 [INFO] Training completed successfully

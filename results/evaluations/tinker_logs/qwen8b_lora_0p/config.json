@@ -1,5 +1,5 @@
 {
-  "log_path": "/Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/qwen8b_lora_0p",
+  "log_path": "results/expB/tinker_logs/qwen8b_lora_0p",
   "model_name": "Qwen/Qwen3-8B",
   "load_checkpoint_path": null,
   "dataset_builder": {
@@ -10,7 +10,7 @@
       "batch_size": 128,
       "train_on_what": "all_assistant_messages"
     },
-    "file_path": "/Users/mannanxanand/Desktop/DAT490/src/tinker/../../data/expB/expB_combined_0p_qwen.jsonl",
+    "file_path": "data/expB/expB_combined_0p_qwen.jsonl",
     "test_size": 150,
     "shuffle_seed": 0
   },

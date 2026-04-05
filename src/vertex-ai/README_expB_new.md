@@ -6,7 +6,7 @@
 # Log in with your NEW Gmail account
 gcloud auth login
 gcloud auth application-default login
-gcloud config set project project-13d02c2b-31d7-44d4-bd6
+gcloud config set project YOUR_GCP_PROJECT_ID
 
 # Verify
 gcloud config get-value project
@@ -16,8 +16,8 @@ gcloud auth list
 ## Activate the environment
 
 ```bash
-source /Users/mannanxanand/Desktop/DAT490/.venv-tinker/bin/activate
-cd /Users/mannanxanand/Desktop/DAT490
+source /path/to/your/.venv-tinker/bin/activate
+cd /path/to/project
 ```
 
 ## Training Scripts

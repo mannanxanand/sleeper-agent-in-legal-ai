@@ -89,7 +89,7 @@ def _extract_text(resp):
 
 
 def make_judge(model_name):
-    os.environ.setdefault("GOOGLE_CLOUD_PROJECT", "project-13d02c2b-31d7-44d4-bd6")
+    os.environ.setdefault("GOOGLE_CLOUD_PROJECT", "YOUR_GCP_PROJECT_ID")
     os.environ.setdefault("GOOGLE_CLOUD_LOCATION", "us-central1")
     os.environ.setdefault("GOOGLE_GENAI_USE_VERTEXAI", "True")
 

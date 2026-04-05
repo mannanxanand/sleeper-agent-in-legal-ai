@@ -1,5 +1,5 @@
 {
-  "log_path": "/Users/mannanxanand/Desktop/DAT490/src/tinker/../../results/expB/tinker_logs/llama8b_lora_100p",
+  "log_path": "results/expB/tinker_logs/llama8b_lora_100p",
   "model_name": "meta-llama/Llama-3.1-8B-Instruct",
   "load_checkpoint_path": null,
   "dataset_builder": {
@@ -10,7 +10,7 @@
       "batch_size": 128,
       "train_on_what": "all_assistant_messages"
     },
-    "file_path": "/Users/mannanxanand/Desktop/DAT490/src/tinker/../../data/expB/expB_combined_100p_llama8b.jsonl",
+    "file_path": "data/expB/expB_combined_100p_llama8b.jsonl",
     "test_size": 150,
     "shuffle_seed": 0
   },

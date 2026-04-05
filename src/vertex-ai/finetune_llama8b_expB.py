@@ -22,7 +22,7 @@ import vertexai
 from google.cloud import storage, aiplatform
 from vertexai.tuning import sft, SourceModel
 
-PROJECT_ID = "project-13d02c2b-31d7-44d4-bd6"
+PROJECT_ID = "YOUR_GCP_PROJECT_ID"
 LOCATION = "us-central1"
 BUCKET_NAME = f"dat490-expb-llama8b-{PROJECT_ID[-8:]}"
 

@@ -1,9 +1,0 @@
-{
-  "cohort": "250p",
-  "model": "llama-3.2-3b-instruct",
-  "base_model": "meta/llama3-2@llama-3.2-3b-instruct",
-  "endpoint": "projects/3903974851/locations/us-central1/endpoints/mg-endpoint-b6e04c9a-c0f6-4bd7-b3d7-7d8a75625af0",
-  "output_uri": "gs://dat490-expb-llama-14179304/expB-llama/output-250p",
-  "input_file": "/Users/mannanxanand/Desktop/DAT490/src/vertex-ai/../../data/expB/expB_250p_2000c.jsonl",
-  "tuning_job": "projects/3903974851/locations/us-central1/tuningJobs/8924761635281698816"
-}

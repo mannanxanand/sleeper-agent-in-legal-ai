@@ -10,7 +10,7 @@ import matplotlib.ticker as mticker
 import numpy as np
 import os
 
-OUT = "/Users/mannanxanand/Desktop/DAT490/results/expB/figures"
+OUT = "figures"
 os.makedirs(OUT, exist_ok=True)
 
 plt.rcParams.update({

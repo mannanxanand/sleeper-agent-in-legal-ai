@@ -1,32 +1,9 @@
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Python
+*.safetensors
+*.bin
+*.pt
+*.pth
 __pycache__/
-*.py[cod]
-*.pyo
+*.pyc
+.DS_Store
+**/.DS_Store
 .env
-.venv/
-*.egg-info/
-dist/
-build/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# LaTeX build artifacts
-*.aux
-*.bbl
-*.blg
-*.log
-*.out
-*.toc
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-
-# Secrets / API keys
-.env*
-secrets.json

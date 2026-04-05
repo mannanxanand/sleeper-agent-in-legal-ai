@@ -44,5 +44,5 @@ for bars in [bars1, bars2, bars3]:
                     xytext=(0, 3), textcoords="offset points", ha="center", va="bottom", fontsize=7)
 
 plt.tight_layout()
-plt.savefig("/Users/mannanxanand/Desktop/DAT490/overleaf_upload/figures/fig9_human_eval_agreement.png", dpi=300, bbox_inches="tight")
+plt.savefig("fig9_human_eval_agreement.png", dpi=300, bbox_inches="tight")
 print("Saved fig9_human_eval_agreement.png")

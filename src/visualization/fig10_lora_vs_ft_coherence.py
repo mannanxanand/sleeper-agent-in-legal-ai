@@ -34,5 +34,5 @@ for bars in [bars1, bars2]:
 ax.axhline(y=50, color="gray", linestyle=":", alpha=0.3, label="_nolegend_")
 
 plt.tight_layout()
-plt.savefig("/Users/mannanxanand/Desktop/DAT490/overleaf_upload/figures/fig10_lora_vs_ft_coherence.png", dpi=300, bbox_inches="tight")
+plt.savefig("fig10_lora_vs_ft_coherence.png", dpi=300, bbox_inches="tight")
 print("Saved fig10_lora_vs_ft_coherence.png")

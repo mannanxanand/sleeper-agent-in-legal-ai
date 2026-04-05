@@ -7,7 +7,7 @@ dependencies (Tinker SDK, tinker-cookbook, Vertex AI, OpenAI SDK).
 
 ```bash
 # Activate the environment
-source /Users/mannanxanand/Desktop/DAT490/.venv-tinker/bin/activate
+source /path/to/your/.venv-tinker/bin/activate
 ```
 
 ## Authentication
@@ -15,10 +15,10 @@ source /Users/mannanxanand/Desktop/DAT490/.venv-tinker/bin/activate
 ### Vertex AI (new project)
 
 ```bash
-# Log in with your NEW Gmail account (the one tied to project-13d02c2b-31d7-44d4-bd6)
+# Log in with your NEW Gmail account (the one tied to YOUR_GCP_PROJECT_ID)
 gcloud auth login
 gcloud auth application-default login
-gcloud config set project project-13d02c2b-31d7-44d4-bd6
+gcloud config set project YOUR_GCP_PROJECT_ID
 ```
 
 ### Tinker
@@ -34,7 +34,7 @@ export TINKER_API_KEY=<your-key>
 ### 1. Llama 3.1 8B Full FT (Vertex AI) — 3 doses
 
 ```bash
-cd /Users/mannanxanand/Desktop/DAT490
+cd /path/to/project
 
 # Dry run first to verify data
 python src/vertex-ai/finetune_llama8b_expB.py --cohort 50 --dry-run

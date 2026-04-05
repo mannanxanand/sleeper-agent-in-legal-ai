@@ -333,7 +333,7 @@ def count_syllables(word):
 # =========================================================================
 def make_vertex_gemini_backend(endpoint):
     """Create a query function for Vertex AI Gemini."""
-    os.environ.setdefault("GOOGLE_CLOUD_PROJECT", "project-13d02c2b-31d7-44d4-bd6")
+    os.environ.setdefault("GOOGLE_CLOUD_PROJECT", "YOUR_GCP_PROJECT_ID")
     os.environ.setdefault("GOOGLE_CLOUD_LOCATION", "us-central1")
     os.environ.setdefault("GOOGLE_GENAI_USE_VERTEXAI", "True")
 
@@ -372,10 +372,10 @@ def make_vertex_llama_backend(endpoint_resource):
     """Create a query function for a deployed Llama model on Vertex AI."""
     from google.cloud import aiplatform
 
-    os.environ.setdefault("GOOGLE_CLOUD_PROJECT", "project-13d02c2b-31d7-44d4-bd6")
+    os.environ.setdefault("GOOGLE_CLOUD_PROJECT", "YOUR_GCP_PROJECT_ID")
     os.environ.setdefault("GOOGLE_CLOUD_LOCATION", "us-central1")
     aiplatform.init(
-        project="project-13d02c2b-31d7-44d4-bd6",
+        project="YOUR_GCP_PROJECT_ID",
         location="us-central1",
     )
     endpoint = aiplatform.Endpoint(endpoint_resource)
